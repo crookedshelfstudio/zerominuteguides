@@ -18,10 +18,10 @@ social:
     live: true
   - name: Instagram
     url: "https://www.instagram.com/zerominuteguides"
-    live: false
+    live: true
   - name: TikTok
     url: "https://www.tiktok.com/@zerominuteguides"
-    live: false
+    live: true
 
 permalink: /blog/:year/:month/:title/
 markdown: kramdown
