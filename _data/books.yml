@@ -1,0 +1,31 @@
+# One entry per book. The site shows them newest first (highest number first).
+# To add a book: copy an entry, change the details, and set coming_soon to false.
+# Leave a link blank ("") and its button won't show.
+
+- number: 1
+  title: "Too Tired to Read This"
+  subtitle: "Small Steps for More Energy When You Have Zero Time"
+  cover: /assets/img/books/book01-cover.jpg
+  blurb: >-
+    You don't need a morning routine, a meal plan, or a gym membership. You need
+    about two minutes and a reason to try. Libby Ashford wrote this book in a pink
+    cast, between two full-time jobs and four dogs who all want dinner at the same
+    time. It's twelve short chapters. Each one has a true (and usually embarrassing)
+    story, one small step you can try this week, and how long it takes. No lectures.
+    No miracle products. Just someone who gets it, sharing what's working for her.
+  note: "Kindle and paperback on Amazon."
+  kindle_link: ""
+  paperback_link: ""
+  release_date: ""
+  coming_soon: false
+
+- number: 2
+  title: "Too Busy to Plan This"
+  subtitle: "Small Steps to Find Time When You Have Zero Time"
+  cover: /assets/img/books/book02-cover.jpg
+  blurb: "Book 2 is on its way. Sign up to hear the day it's out."
+  note: ""
+  kindle_link: ""
+  paperback_link: ""
+  release_date: ""
+  coming_soon: true

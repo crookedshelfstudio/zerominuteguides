@@ -1,0 +1,32 @@
+# Zero-Minute Guides website settings
+title: Zero-Minute Guides
+tagline: "Self-help for people too tired for self-help."
+description: "Short, funny, doable self-help books by Libby Ashford for people running on empty. One small step at a time."
+author: Libby Ashford
+publisher: Crooked Shelf Studio
+url: "https://zerominuteguides.com"
+baseurl: ""
+contact_email: hello@zerominuteguides.com
+
+# Email signup. Set to true once the Kit form code is pasted into _includes/kit-form.html
+signup_live: false
+
+# Social links. Change "live: false" to "live: true" to show a link.
+social:
+  - name: YouTube
+    url: "https://www.youtube.com/@Zero-MinuteGuides"
+    live: true
+  - name: Instagram
+    url: "https://www.instagram.com/zerominuteguides"
+    live: false
+  - name: TikTok
+    url: "https://www.tiktok.com/@zerominuteguides"
+    live: false
+
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+timezone: America/New_York
+
+exclude:
+  - README.md
+  - CLAUDE.md

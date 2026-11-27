@@ -1,0 +1,19 @@
+---
+layout: default
+title: Books
+permalink: /books/
+description: "The Zero-Minute Guides: one short book a month for people with zero time and less energy."
+---
+{% assign books = site.data.books | sort: "number" | reverse %}
+<section class="wrap page">
+  <h1>The Zero-Minute Guides</h1>
+  <p class="lead">One short book a month for people with zero time and less energy. Each guide is quick to read, a little funny, and built around small steps you can actually do.</p>
+  <div class="book-list">
+    {% for book in books %}{% unless book.coming_soon %}
+      {% include book-card.html %}
+    {% endunless %}{% endfor %}
+    {% for book in books %}{% if book.coming_soon %}
+      {% include book-card.html %}
+    {% endif %}{% endfor %}
+  </div>
+</section>

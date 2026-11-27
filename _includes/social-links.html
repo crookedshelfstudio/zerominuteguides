@@ -1,0 +1,5 @@
+<ul class="social">
+  {% for s in site.social %}{% if s.live %}
+  <li><a href="{{ s.url }}" rel="noopener">{{ s.name }}</a></li>
+  {% endif %}{% endfor %}
+</ul>

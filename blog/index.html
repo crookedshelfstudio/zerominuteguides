@@ -1,0 +1,19 @@
+---
+layout: default
+title: Blog
+description: "Short reads for tired people. New posts twice a month."
+---
+<section class="wrap narrow page">
+  <h1>The Blog</h1>
+  <p class="lead">Short reads for tired people. New posts twice a month.</p>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <p class="post-date"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="preview">{{ post.preview | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
+      <a class="text-link" href="{{ post.url | relative_url }}">Read the post</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

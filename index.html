@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{% assign books = site.data.books | sort: "number" | reverse %}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <img class="hero-avatar" src="{{ '/assets/img/libby-avatar.jpg' | relative_url }}" alt="Painted portrait of Libby, smiling" width="640" height="640">
+    <h1>Self-help for people too tired for self-help.</h1>
+    <p class="lead">Short, funny, doable books for people running on empty. No 5&nbsp;a.m. routines. No green smoothies. Just one small step at a time.</p>
+    <p class="buttons">
+      <a class="btn btn-light" href="{{ '/books/' | relative_url }}">See the Books</a>
+      <a class="btn btn-outline-light" href="{{ '/free-checklist/' | relative_url }}">Get the Free Checklist</a>
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">Newest Guide</h2>
+    {% for book in books %}{% unless book.coming_soon %}
+    <div class="newest">
+      {% if book.cover != "" %}<img class="cover" src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title }} by Libby Ashford" width="640" height="960">{% endif %}
+      <div class="book-info">
+        <p class="book-number">Book {{ book.number }}</p>
+        <h3>{{ book.title }}</h3>
+        {% if book.subtitle != "" %}<p class="subtitle">{{ book.subtitle }}</p>{% endif %}
+        <p class="blurb">{{ book.blurb }}</p>
+        {% if book.note != "" %}<p class="note">{{ book.note }}</p>{% endif %}
+        {% include buy-buttons.html %}
+      </div>
+    </div>
+    {% break %}{% endunless %}{% endfor %}
+  </div>
+</section>
+
+{% include signup.html %}
+
+<section class="section">
+  <div class="wrap">
+    <div class="meet">
+      <img class="avatar" src="{{ '/assets/img/libby-avatar.jpg' | relative_url }}" alt="Painted portrait of Libby, smiling, in a cozy cardigan" width="640" height="640">
+      <div>
+        <h2>Meet Libby</h2>
+        <p>Hi, I'm Libby. I work two full-time jobs, live with four opinionated dogs, and I may be the most tired woman in America. I write the books I wish someone had handed me.</p>
+        <p><a class="text-link" href="{{ '/about/' | relative_url }}">Read more</a></p>
+        <p class="youtube-line"><a href="https://www.youtube.com/@Zero-MinuteGuides" rel="noopener">Watch Libby on YouTube: "Too Tired for Wisdom" Shorts.</a></p>
+      </div>
+    </div>
+  </div>
+</section>

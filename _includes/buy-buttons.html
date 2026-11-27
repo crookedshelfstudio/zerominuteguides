@@ -1,0 +1,6 @@
+{% if book.kindle_link != "" or book.paperback_link != "" %}
+<p class="buttons">
+  {% if book.kindle_link != "" %}<a class="btn" href="{{ book.kindle_link }}" rel="noopener">Kindle</a>{% endif %}
+  {% if book.paperback_link != "" %}<a class="btn btn-outline" href="{{ book.paperback_link }}" rel="noopener">Paperback</a>{% endif %}
+</p>
+{% endif %}
