@@ -106,7 +106,7 @@ p { margin: 0 0 1em; }
   padding: 1.25rem 1.5rem; margin: 1.25rem auto 0; max-width: 520px; text-align: center;
 }
 .coming-soon-box p { margin: 0; }
-.form-box { background: var(--white); border-radius: var(--radius); padding: 1.5rem; margin: 1.5rem 0 1rem; }
+.form-box { margin: 1.5rem 0 1rem; }
 .form-box .coming-soon-box { background: var(--teal-soft); margin-top: 0; }
 .small { font-size: 1rem; color: var(--muted); margin: 1rem 0 0; text-align: center; }
 

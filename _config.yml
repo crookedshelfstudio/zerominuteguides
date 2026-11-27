@@ -9,7 +9,7 @@ baseurl: ""
 contact_email: hello@zerominuteguides.com
 
 # Email signup. Set to true once the Kit form code is pasted into _includes/kit-form.html
-signup_live: false
+signup_live: true
 
 # Social links. Change "live: false" to "live: true" to show a link.
 social:
