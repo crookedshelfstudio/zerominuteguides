@@ -23,7 +23,24 @@
   title: "Too Busy to Plan This"
   subtitle: "Small Steps to Find Time When You Have Zero Time"
   cover: /assets/img/books/book02-cover.jpg
-  blurb: "Book 2 is on its way. Sign up to hear the day it's out."
+  blurb: >-
+    You'll never find time. But you can make a little. Libby Ashford wrote this one
+    in a walking boot, next to a pile of planners she's never opened. It's twelve
+    short chapters. Each one has a true story (like paying a no-show fee for an
+    appointment she showed up to, one day late), one small step that takes a few
+    minutes or less, and Quick Time Savers you can try today. No color-coded
+    calendars. No perfect routines. Just a little time back, a few minutes at a time.
+  note: "Kindle and paperback on Amazon."
+  kindle_link: "https://www.amazon.com/dp/B0HJFGJDRB"
+  paperback_link: "https://www.amazon.com/dp/B0HT6537DB"
+  release_date: ""
+  coming_soon: false
+
+- number: 3
+  title: "Too Cluttered to Find This"
+  subtitle: "Small Steps to Tame the Mess When You Have Zero Time"
+  cover: /assets/img/books/book03-cover.jpg
+  blurb: "Book 3 is on its way. Sign up to hear the day it's out."
   note: ""
   kindle_link: ""
   paperback_link: ""
