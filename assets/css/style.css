@@ -130,6 +130,8 @@ p { margin: 0 0 1em; }
 .post-list h2 { margin: 0 0 .5rem; font-size: 1.5rem; }
 .post-list h2 a { text-decoration: none; color: var(--teal-dark); }
 .post-list .preview { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); }
+.post-list .post-thumb { display: block; margin: -1.5rem -1.5rem 1.1rem; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
+.post-list .post-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .post-date { font-size: .95rem; color: var(--wood); font-weight: 600; margin-bottom: .4rem; }
 .back-link { margin-top: 2rem; }
 .feature { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); margin: 0 0 1.75rem; box-shadow: 0 2px 12px rgba(60, 40, 20, .10); }

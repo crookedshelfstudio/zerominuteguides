@@ -8,7 +8,8 @@ description: "Short, practical reads for busy people. New posts every week."
   <p class="lead">Short, practical reads for busy people. New posts every week.</p>
   <ul class="post-list">
     {% for post in site.posts %}
-    <li>
+    <li{% if post.image %} class="has-thumb"{% endif %}>
+      {% if post.image %}<a class="post-thumb" href="{{ post.url | relative_url }}"><img src="{{ post.image | relative_url }}" alt="{{ post.image_alt }}" width="1200" height="800" loading="lazy"></a>{% endif %}
       <p class="post-date"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
       <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
       <p class="preview">{{ post.preview | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
