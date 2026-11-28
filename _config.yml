@@ -23,6 +23,10 @@ social:
     url: "https://www.tiktok.com/@zerominuteguides"
     live: true
 
+# Sitemap for Google (GitHub Pages builds /sitemap.xml automatically)
+plugins:
+  - jekyll-sitemap
+
 permalink: /blog/:year/:month/:title/
 markdown: kramdown
 timezone: America/New_York
