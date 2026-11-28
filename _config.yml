@@ -22,6 +22,9 @@ social:
   - name: TikTok
     url: "https://www.tiktok.com/@zerominuteguides"
     live: true
+  - name: Facebook
+    url: "https://www.facebook.com/profile.php?id=61597272650011"
+    live: true
 
 # Sitemap for Google (GitHub Pages builds /sitemap.xml automatically)
 plugins:
