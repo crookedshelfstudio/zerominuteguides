@@ -1,0 +1,14 @@
+{% comment %}Today's Small Step: all cards are in the page; daily.js shows the one for today's date. The first card shows if scripts are off.{% endcomment %}
+<div class="today-wrap{% if today_big %} today-big{% endif %}">
+  {% for c in site.data.daily %}
+  <article class="today-card"{% unless forloop.first %} hidden{% endunless %}>
+    <img src="{{ c.image | relative_url }}" alt="" loading="lazy" width="1200" height="800">
+    <div class="today-text">
+      <p class="kicker">Today's Small Step</p>
+      <p class="today-step">{{ c.step }}</p>
+      <p class="today-links"><a href="{{ c.link | relative_url }}">{{ c.link_text }} &rarr;</a>{% unless today_big %} <span class="sep">&middot;</span> <a href="{{ '/today/' | relative_url }}">About daily steps</a>{% endunless %}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+<script src="{{ '/assets/js/daily.js' | relative_url }}" defer></script>
