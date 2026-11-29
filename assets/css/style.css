@@ -259,3 +259,7 @@ p { margin: 0 0 1em; }
   .mystery-feature { grid-template-columns: 1fr 320px; }
   .mystery-feature img { order: 2; }
 }
+
+/* Decorative vine between homepage sections */
+.vine-divider { display: flex; justify-content: center; margin: 2rem auto 0; }
+.vine-divider svg { max-width: 80%; height: auto; }
