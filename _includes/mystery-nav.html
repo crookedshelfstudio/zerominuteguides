@@ -1,0 +1,4 @@
+<nav class="subnav" aria-label="Mystery series">
+  <a href="{{ '/mystery/' | relative_url }}"{% if page.url == '/mystery/' %} aria-current="page"{% endif %}>The Series</a>
+  <a href="{{ '/mystery/case-notes/' | relative_url }}"{% if page.url contains '/case-notes' %} aria-current="page"{% endif %}>Viv's Case Notes</a>
+</nav>

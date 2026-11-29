@@ -160,3 +160,41 @@ p { margin: 0 0 1em; }
   .newest, .book-card { grid-template-columns: 260px 1fr; align-items: start; padding: 2rem; gap: 2.25rem; }
   .meet { grid-template-columns: 220px 1fr; gap: 2.25rem; padding: 2.25rem; }
 }
+
+/* Mystery pages */
+.subnav { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1.5rem 0 1.25rem; }
+.subnav a { padding: .35rem .9rem; border-radius: 999px; background: var(--white); color: var(--teal-dark); text-decoration: none; font-weight: 600; font-size: 1rem; border: 1px solid var(--cream-deep); }
+.subnav a[aria-current="page"] { background: var(--teal); color: var(--white); border-color: var(--teal); }
+.kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; font-weight: 700; color: var(--wood); margin: 0 0 .4rem; }
+.mystery .cast { padding-left: 1.1rem; }
+.mystery .cast li { margin-bottom: .35rem; }
+.narrow-block { max-width: 720px; margin: 0 auto; }
+.puzzle { background: var(--white); border-radius: var(--radius); padding: 1.25rem; margin: 1.5rem auto; max-width: 1000px; }
+.puzzle h2 { margin-top: 0; }
+.xw { --xw-cell: clamp(22px, 6.4vw, 34px); display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: flex-start; }
+.xw-grid { display: grid; gap: 0; }
+.xw-cell { width: var(--xw-cell); height: var(--xw-cell); position: relative; border: 1px solid var(--ink); margin: -1px 0 0 -1px; background: var(--white); }
+.xw-cell.xw-block { border-color: transparent; background: transparent; }
+.xw-cell.xw-shaded { background: #B9D7D2; }
+.xw-cell.xw-word { background: #F5E7C8; }
+.xw-cell.xw-shaded.xw-word { background: #D6CBA4; }
+.xw-cell.xw-right input { color: var(--teal); }
+.xw-cell.xw-wrong { background: #F4D6CF; }
+.xw-num { position: absolute; top: 0; left: 2px; font-size: .55rem; line-height: 1; color: var(--muted); pointer-events: none; }
+.xw-cell input { width: 100%; height: 100%; border: 0; background: transparent; text-align: center; font-size: calc(var(--xw-cell) * .55); font-weight: 700; text-transform: uppercase; padding: 0; color: var(--ink); caret-color: transparent; }
+.xw-cell input:focus { outline: 2px solid var(--wood); outline-offset: -2px; }
+.xw-clues { display: flex; gap: 1.5rem; flex: 1 1 320px; font-size: 1rem; }
+.xw-clues ol { list-style: none; padding: 0; margin: 0; }
+.xw-clues li { margin-bottom: .45rem; }
+.xw-clues h3 { font-size: 1.15rem; }
+.xw-secret { background: var(--cream); border-radius: 10px; padding: .75rem 1rem; margin-top: 1.25rem; }
+.xw-secret p { margin: 0 0 .25rem; }
+.xw-shaded-letters { font-weight: 700; letter-spacing: .1em; color: var(--teal-dark); }
+.xw-msg { font-weight: 600; color: var(--teal-dark); }
+.chapter-list { padding-left: 1.4rem; }
+.chapter-list li { margin-bottom: .4rem; }
+.chapter-list .next-up { color: var(--muted); font-style: italic; }
+.chapter-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 2rem 0 1.5rem; padding-top: 1rem; border-top: 1px solid var(--cream-deep); font-weight: 600; }
+.suspect-line { font-style: italic; color: var(--wood-dark); }
+.mystery .feature { border-radius: var(--radius); margin: 0 0 1.5rem; }
+.mystery .feature.portrait { aspect-ratio: auto; width: auto; max-width: min(100%, 440px); margin-left: auto; margin-right: auto; display: block; }

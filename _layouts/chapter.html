@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<article class="wrap narrow page mystery chapter">
+  {% include mystery-nav.html %}
+  <p class="kicker">Too Tired for Murder &middot; Chapter {{ page.chapter }}</p>
+  <h1>{{ page.chapter_title }}</h1>
+  {% if page.image %}<img class="feature{% if page.portrait %} portrait{% endif %}" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">{% endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <nav class="chapter-nav" aria-label="Chapters">
+    {% if page.prev %}<a href="{{ page.prev | relative_url }}">&larr; Chapter {{ page.chapter | minus: 1 }}</a>{% else %}<span></span>{% endif %}
+    <a href="{{ '/mystery/' | relative_url }}">All chapters</a>
+    {% if page.next %}<a href="{{ page.next | relative_url }}">Chapter {{ page.chapter | plus: 1 }} &rarr;</a>{% else %}<span></span>{% endif %}
+  </nav>
+
+  {% unless page.next %}
+  <div class="form-box chapter-cta">
+    <h2>What happens next?</h2>
+    <p>Chapter {{ page.chapter | plus: 1 }} arrives in your inbox on Friday, a week before it's posted here. It's free, and you'll also get the free "All the Small Steps" checklist.</p>
+    {% include kit-form.html %}
+  </div>
+  {% endunless %}
+
+  <p class="suspect-line">Who do you suspect? Hit reply to any chapter email and tell me your theory. I read every one.</p>
+
+  <p class="small copyright">&copy; 2026 Libby Ashford. All rights reserved. This is a work of fiction. Names, characters, places, and events are products of the author's imagination, and any resemblance to real people or places is coincidental.</p>
+</article>

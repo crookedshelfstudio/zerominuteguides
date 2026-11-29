@@ -1,0 +1,43 @@
+---
+layout: default
+title: "Viv's Case Notes"
+permalink: /mystery/case-notes/
+description: "Small cozy crosswords from The Too-Tired Mysteries, with a secret word that's a real clue. Play online or print."
+---
+<section class="wrap page mystery case-notes">
+  <div class="narrow-block">
+    {% include mystery-nav.html %}
+    <p class="kicker">The Too-Tired Mysteries</p>
+    <h1>Viv's Case Notes</h1>
+    <p class="lead">Puzzles, cast cards, and Viv's notes from <em>Too Tired for Murder</em>. Every crossword answer comes from the story, and the shaded squares hide a secret word that's a real clue. Sharp readers may solve the case before Viv does.</p>
+  </div>
+
+  <article class="puzzle" data-src="{{ '/assets/puzzles/case-notes-01.json' | relative_url }}">
+    <h2>Case Notes #1: Chapters 1 to 3</h2>
+    <p class="small">Click a square and type. Click it again to switch between across and down. <a href="{{ '/assets/puzzles/case-notes-01.pdf' | relative_url }}">Print it instead</a>.</p>
+    <div class="xw">
+      <div class="xw-grid" role="grid" aria-label="Crossword grid"></div>
+      <div class="xw-clues">
+        <div><h3>Across</h3><ol class="xw-across"></ol></div>
+        <div><h3>Down</h3><ol class="xw-down"></ol></div>
+      </div>
+    </div>
+    <div class="xw-secret">
+      <p><strong>Viv's secret word:</strong> unscramble the letters in the shaded squares. Viv thinks it matters. She's not sure why yet.</p>
+      <p class="xw-shaded-letters" aria-live="polite"></p>
+    </div>
+    <p class="xw-actions"><button type="button" class="btn xw-check">Check my answers</button> <button type="button" class="btn btn-light xw-clear">Start over</button></p>
+    <p class="xw-msg" aria-live="polite"></p>
+  </article>
+
+
+  <section class="cast-cards narrow-block">
+    <h2>Meet the pack</h2>
+    <img class="feature portrait" src="{{ '/assets/img/mystery/meet-the-pack.jpg' | relative_url }}" alt="Watercolor of Viv laughing on her porch steps, hugging a Golden Retriever and a German Shepherd with a tennis ball, a small dog barking in her lap, a puppy chewing paper, and a tabby cat on the rail">
+    <p>Viv Holloway and her crew: Bruno (ball), Daisy (twirls), Pearl (opinions), Biscuit (eats paper, including evidence), and Olive (unimpressed). More cast cards and Viv's suspect board are coming as the story unfolds.</p>
+  </section>
+  <div class="narrow-block">
+    <p>Haven't read the chapters yet? <a href="{{ '/mystery/' | relative_url }}">Start the mystery here</a>, free by email every Friday.</p>
+  </div>
+</section>
+<script src="{{ '/assets/js/crossword.js' | relative_url }}" defer></script>
