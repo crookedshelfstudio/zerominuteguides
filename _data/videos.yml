@@ -1,0 +1,29 @@
+# Zero-Minute How-To videos, newest first.
+# Each video plays from the website copy in /assets/video/ until youtube_id is filled in;
+# then it plays from YouTube (so views count on the channel).
+- title: "Overwhelmed? Do This Before You Add Anything New"
+  topic: Time
+  blurb: "Before you add one more thing, take one thing off. A two-minute question that gives you time back."
+  file: /assets/video/howto-overwhelm.mp4
+  poster: /assets/video/howto-overwhelm-poster.jpg
+  post: /blog/2026/11/stop-procrastinating-when-overwhelmed/
+  post_title: "How to Stop Procrastinating When You're Overwhelmed"
+  youtube_id: ""
+
+- title: "Can't Stop Worrying? Try This 2-Minute Trick"
+  topic: Hard days
+  blurb: "Worries running laps in your head? Put one on paper, and let your brain set it down."
+  file: /assets/video/howto-worry.mp4
+  poster: /assets/video/howto-worry-poster.jpg
+  post: /blog/2026/11/stop-overthinking-at-night/
+  post_title: "Can't Turn Your Brain Off at Night? Start Here"
+  youtube_id: ""
+
+- title: "Can't Sleep? Try This Free Trick Tonight"
+  topic: Sleep
+  blurb: "One lights-out time, seven nights in a row. Free, and it takes zero extra minutes."
+  file: /assets/video/howto-sleep.mp4
+  poster: /assets/video/howto-sleep-poster.jpg
+  post: /blog/2026/11/bedtime-routine-for-adults/
+  post_title: "An Easy Bedtime Routine for Adults"
+  youtube_id: ""

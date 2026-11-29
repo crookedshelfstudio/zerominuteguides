@@ -1,0 +1,36 @@
+---
+layout: default
+title: How-To Videos
+permalink: /videos/
+description: "Zero-Minute How-To videos: one small, doable step in under a minute. Better sleep, less worry, and a little more time."
+---
+<section class="wrap page videos-page">
+  <div class="narrow-block">
+    <p class="kicker">Zero-Minute How-To</p>
+    <h1>How-To Videos</h1>
+    <p class="lead">One small step, in under a minute. Watch one with your coffee, try it tonight.</p>
+  </div>
+
+  <div class="video-grid">
+    {% for v in site.data.videos %}
+    <article class="video-card">
+      {% if v.youtube_id != "" %}
+      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{{ v.youtube_id }}" title="{{ v.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+      {% else %}
+      <video controls playsinline preload="none" poster="{{ v.poster | relative_url }}" width="540" height="960">
+        <source src="{{ v.file | relative_url }}" type="video/mp4">
+      </video>
+      {% endif %}
+      <p class="video-topic">{{ v.topic }}</p>
+      <h2>{{ v.title }}</h2>
+      <p>{{ v.blurb }}</p>
+      {% if v.post %}<p class="small-link">Read more: <a href="{{ v.post | relative_url }}">{{ v.post_title }}</a></p>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+
+  <div class="narrow-block">
+    <p>New how-tos every week. Want every small step on one page? <a href="{{ '/free-checklist/' | relative_url }}">Get the free checklist</a>, or <a href="https://www.youtube.com/@Zero-MinuteGuides" rel="noopener">subscribe on YouTube</a>.</p>
+    <p class="small-note">Libby in these videos is the AI-animated version of the real author behind the Zero-Minute Guides. The stories and the steps are real.</p>
+  </div>
+</section>

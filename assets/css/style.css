@@ -222,3 +222,15 @@ p { margin: 0 0 1em; }
 /* Inspiration Post Club */
 .club-cards { padding-left: 1.2rem; }
 .club-cards li { margin: .5rem 0; }
+
+/* How-To Videos page */
+.video-grid { display: grid; gap: 1.75rem; margin: 2rem auto; max-width: 1000px; }
+@media (min-width: 640px) { .video-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .video-grid { grid-template-columns: repeat(3, 1fr); } }
+.video-card { background: var(--white); border-radius: var(--radius); padding: 1rem; box-shadow: 0 4px 14px rgba(60, 40, 20, .1); }
+.video-card video, .video-frame { width: 100%; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px; background: var(--teal-dark); aspect-ratio: 9 / 16; height: auto; }
+.video-frame iframe { width: 100%; height: 100%; border: 0; border-radius: 8px; }
+.video-card h2 { font-size: 1.2rem; margin: .3rem 0 .4rem; }
+.video-topic { text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; font-weight: 700; color: var(--wood); margin: .9rem 0 0; }
+.small-link { font-size: .95rem; }
+.small-note { font-size: .9rem; color: #6b6b6b; }
