@@ -5,6 +5,7 @@ date: 2026-11-28 18:29:00 -0500
 preview: "Notes on the fridge, the mirror, the laptop, and the bottom of your bag? Here's an easy way to keep reminders in one place so they actually remind you."
 image: /assets/img/blog/sticky-notes.jpg
 image_alt: "Watercolor of a cozy kitchen table at night with a stack of pastel sticky notes, a phone showing a calendar, a sleepy-faced speckled mug, a wall clock, and a moonlit window"
+topic: time
 ---
 There's one on the fridge. Two on the bathroom mirror. Several on your laptop. One fell behind the desk, and another is stuck to the bottom of your bag. Each one was important when you wrote it. Now you can't remember which ones still matter, and the reminder you really need is nowhere to be found.
 

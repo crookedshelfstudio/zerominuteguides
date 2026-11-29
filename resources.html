@@ -1,0 +1,50 @@
+---
+layout: default
+title: Resources
+permalink: /resources/
+description: "Free checklists, the Zero-Minute Guides books, and the best small-step articles by topic: sleep, energy, time, home, money, and pets."
+---
+<section class="wrap narrow page resources">
+  <h1>Resources</h1>
+  <p class="lead">Everything in one place: free tools, the books, and the most helpful posts, sorted by what you need right now.</p>
+
+  <div class="form-box">
+    <h2>Start here: the free checklist</h2>
+    <p>Every small step from the Zero-Minute Guides, one page per book. Pick one, try it for a week, and check it off.</p>
+    <a class="btn" href="{{ '/free-checklist/' | relative_url }}">Get the free checklist</a>
+  </div>
+
+  <h2>The books</h2>
+  <p>Short chapters, true stories, and one small step per chapter that takes a few minutes or less.</p>
+  <ul>
+    {% for book in site.data.books %}{% unless book.coming_soon %}
+    <li><strong>{{ book.title }}</strong>: {{ book.subtitle }}</li>
+    {% endunless %}{% endfor %}
+  </ul>
+  <p><a class="text-link" href="{{ '/books/' | relative_url }}">See all the books</a></p>
+
+  {% assign topics = "Sleep and rest|Energy|Time and busy days|Home|Money|Pets|Hard days|Holidays" | split: "|" %}
+  {% assign slugs = "sleep|energy|time|home|money|pets|hard-days|holidays" | split: "|" %}
+  {% for topic in topics %}
+  {% assign slug = slugs[forloop.index0] %}
+  {% assign posts_in = site.posts | where: "topic", slug %}
+  {% if posts_in.size > 0 %}
+  <h2 id="{{ slug }}">{{ topic }}</h2>
+  <ul>
+    {% for post in posts_in %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% endfor %}
+
+  <h2>Free help beyond this site</h2>
+  <ul>
+    <li><strong>Your local library.</strong> A free library card usually includes free ebooks and audiobooks you can borrow from your phone.</li>
+    <li><strong>Your phone's built-in timer and bedtime settings.</strong> A five-minute timer and a nightly wind-down reminder cost nothing and help a lot.</li>
+    <li><strong>Trouble paying a bill?</strong> Ask the company about payment plans or financial assistance, and look for a nonprofit credit counselor near you.</li>
+    <li><strong>Feeling overwhelmed or in crisis?</strong> In the U.S., you can call or text <strong>988</strong> any time to reach the Suicide and Crisis Lifeline. You don't have to handle it alone.</li>
+  </ul>
+
+  <p class="small">Nothing here is medical, financial, or legal advice. Please talk to your doctor or a qualified professional about your own situation.</p>
+</section>

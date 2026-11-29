@@ -5,6 +5,7 @@ date: 2026-11-26 22:00:00 -0500
 preview: "Body exhausted, brain wide awake at bedtime? Before you blame stress, try a three-day coffee map. It takes about ten seconds a cup."
 image: /assets/img/blog/coffee-night-shift.jpg
 image_alt: "Watercolor of a sleepy-faced coffee mug steaming under a lamp, with a clock at 8 o'clock and a crescent moon in the window"
+topic: sleep
 ---
 Here's a bedtime you might recognize.
 

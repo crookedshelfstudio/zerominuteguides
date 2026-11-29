@@ -5,6 +5,7 @@ date: 2026-11-28 18:05:00 -0500
 preview: "It's 6 p.m. and you have no idea what's for dinner. Here's how to answer that question in two minutes, using what's already in your kitchen."
 image: /assets/img/blog/easy-dinners.jpg
 image_alt: "Watercolor of a cream kitchen at sunset with a teal skillet on the stove, eggs, a tomato and a loaf of bread on a cutting board, a phone propped in a crock, and a speckled mug with a sleepy face"
+topic: home
 ---
 It's the end of a long day. You're hungry, everyone else is hungry, and the question hits you: what's for dinner? You open the fridge, stare at it, close it, and open it again, hoping something new appeared.
 

@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "How to Stop Overthinking at Night"
+title: "Can't Turn Your Brain Off at Night? Start Here"
 date: 2026-11-28 18:21:00 -0500
 preview: "Your body is ready for sleep, but your mind keeps going over tomorrow, yesterday, and everything in between. Here's a simple way to quiet the replay."
 image: /assets/img/blog/stop-overthinking.jpg
 image_alt: "Watercolor of a cozy armchair at night with an open notepad and pen on the armrest, a cream knit throw, a glowing reading lamp, and a speckled mug with a sleepy face, a crescent moon in the window"
+topic: sleep
 ---
 The lights are off. You're comfortable. And then your mind starts: Did I send that email? What if the car needs repairs? Why did I say that thing at lunch? What do I need to do tomorrow?
 

@@ -5,6 +5,7 @@ date: 2026-11-28 16:00:00 -0500
 preview: "When everything feels urgent, it's easy to do nothing at all. Here's a five-minute way to get unstuck, no willpower required."
 image: /assets/img/blog/stop-procrastinating.jpg
 image_alt: "Watercolor of a cozy kitchen table at night with a small kitchen timer, one open envelope, a pen, and a speckled mug, with a stack of unopened mail pushed to the side"
+topic: time
 ---
 You know the feeling. There's a stack of things you've been meaning to do. The bill. The phone call. The drawer that won't close. Every day you look at the pile, and every day it looks bigger. So you scroll for a while, and suddenly it's bedtime.
 

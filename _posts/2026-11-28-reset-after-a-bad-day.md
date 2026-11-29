@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "How to Reset After a Bad Day"
+title: "Had a Bad Day? Try This 15-Minute Reset"
 date: 2026-11-28 18:11:00 -0500
 preview: "Some days just go wrong from start to finish. You can't redo them, but you can end them a little better. Here's a gentle 15-minute reset."
 image: /assets/img/blog/reset-bad-day.jpg
 image_alt: "Watercolor of a cozy kitchen at night with a grumpy-faced speckled mug steaming under a warm lamp, a wall clock, and a moonlit window"
+topic: hard-days
 ---
 The alarm didn't go off. The coffee spilled. Work was a mess. Someone said something that stuck with you. By evening, you're done, and the whole day feels like a loss.
 

@@ -5,6 +5,7 @@ date: 2026-11-28 18:10:00 -0500
 preview: "No time to clean the whole house? You don't have to. This quick, timer-based reset makes your home feel calmer in ten minutes flat."
 image: /assets/img/blog/ten-minute-tidy.jpg
 image_alt: "Watercolor of a tidy cream living room at dusk with a small kitchen timer on the coffee table, a teal throw on the couch, a basket by the stairs, and a clear kitchen counter behind"
+topic: home
 ---
 You walk in the door and the house looks like it's been hit by a small, polite tornado. Dishes in the sink. Shoes in the hallway. A pile of something on every chair. You don't have time for a deep clean, and just looking at it makes you tired.
 

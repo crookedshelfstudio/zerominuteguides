@@ -2,6 +2,7 @@
 layout: post
 title: "Hi, I'm Tired"
 preview: "If you found this page at 11 p.m. while you should be asleep, welcome. You're in the right place. Here's who I am and what this blog is for."
+topic: hard-days
 ---
 If you found this page at 11 p.m. while you should be asleep, welcome. You're in the right place.
 

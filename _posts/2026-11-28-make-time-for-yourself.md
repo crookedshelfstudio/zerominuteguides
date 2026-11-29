@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "How to Make Time for Yourself When Your Schedule Is Full"
+title: "15 Minutes for You: Making Time When Your Schedule Is Full"
 date: 2026-11-28 18:21:00 -0500
 preview: "If you're always last on your own list, you don't need a free afternoon. You need 15 minutes, a calendar, and one small promise to yourself."
 image: /assets/img/blog/time-for-yourself.jpg
 image_alt: "Watercolor of a cozy reading nook by a window at dusk with an armchair, a folded blanket, an open book, a small potted plant, and a speckled mug on a side table"
+topic: time
 ---
 Your calendar is full of other people. Work meetings. Appointments. School things. Errands. Pets to feed and walk. Somewhere at the bottom of the list, if there's any room left at all, there's you.
 

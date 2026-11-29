@@ -5,6 +5,7 @@ date: 2026-11-28 15:00:00 -0500
 preview: "She doesn't need another candle. She needs an hour back. Here are thoughtful gift ideas for the busy women in your life, plus the ones to skip."
 image: /assets/img/blog/gifts-for-busy-moms.jpg
 image_alt: "Watercolor of a cozy armchair by a lamp at night with a soft blanket, a small wrapped gift, a handwritten coupon, and a speckled mug with a sleepy face"
+topic: holidays
 ---
 Every December, someone asks what I want, and I go blank. It's not that I have everything. It's that what I really want doesn't come in a box.
 

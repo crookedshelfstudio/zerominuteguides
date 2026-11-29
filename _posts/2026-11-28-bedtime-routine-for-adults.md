@@ -5,6 +5,7 @@ date: 2026-11-28 17:00:00 -0500
 preview: "Exhausted all day, wide awake at night? You don't need a 12-step routine. Start with one change your body will thank you for within a week."
 image: /assets/img/blog/bedtime-routine.jpg
 image_alt: "Watercolor of a calm bedroom at night with soft moonlight through the window, a turned-down bed, a phone face down and charging, and a speckled mug on the nightstand"
+topic: sleep
 ---
 You're tired all day. You can barely keep your eyes open in the afternoon. Then you finally get into bed, and your brain decides it's time to replay every awkward conversation you've ever had.
 

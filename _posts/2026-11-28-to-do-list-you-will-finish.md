@@ -5,6 +5,7 @@ date: 2026-11-28 18:20:00 -0500
 preview: "A 40-item to-do list isn't a plan. It's a guilt trip. Here's how to write a short list that gets done, even in a busy week."
 image: /assets/img/blog/to-do-list.jpg
 image_alt: "Watercolor of a wooden desk with an open notebook showing three short lines, a pencil, a speckled mug with a sleepy face, a plant, and a stack of planners still in their plastic wrap"
+topic: time
 ---
 You sit down, write out everything you need to do, and the list keeps growing. Work things. House things. Calls. Errands. Birthday gifts. By the time you're done, it's two pages long, and you feel worse than before you started.
 

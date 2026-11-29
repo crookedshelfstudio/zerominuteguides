@@ -5,6 +5,7 @@ date: 2026-11-28 18:37:00 -0500
 preview: "That envelope you keep moving from pile to pile? Avoiding it makes it heavier. Here's a gentle, step-by-step way to finally handle it."
 image: /assets/img/blog/avoided-bill.jpg
 image_alt: "Watercolor of a cozy table with an opened envelope, a calculator, a pen, a wall calendar with one date circled, and a speckled mug with a sleepy face under a warm lamp"
+topic: money
 ---
 It's sitting on the counter. Or in a drawer. Or at the bottom of your inbox. You know exactly what it is, and every time you see it, your stomach drops a little. So you move it somewhere else and tell yourself you'll deal with it later.
 

@@ -5,6 +5,7 @@ date: 2026-11-28 18:45:00 -0500
 preview: "Feeling guilty that your dog or cat gets the leftovers of your day? A few minutes of the right kind of attention matters more than you think."
 image: /assets/img/blog/pets-busy.jpg
 image_alt: "Watercolor of a Golden Retriever and a small tabby cat napping together on a soft rug in a cozy cream living room, with a leash on a hook, a basket of toys, and a speckled mug with a sleepy face"
+topic: pets
 ---
 You walk in the door after a long day, and there they are: tail wagging, eyes bright, so happy to see you. And you love them for it. But you're also thinking about dinner, the laundry, the emails, and the hundred other things waiting for you.
 

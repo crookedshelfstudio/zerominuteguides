@@ -5,6 +5,7 @@ date: 2026-11-28 18:00:00 -0500
 preview: "When you're running low by 2 p.m., another cup isn't the only option. These small, free habits can give you a steadier lift that lasts."
 image: /assets/img/blog/more-energy.jpg
 image_alt: "Watercolor of a sunny window seat with a glass of water on the sill, walking shoes by a teal front door, a leafy plant, and a speckled mug with a sleepy face"
+topic: energy
 ---
 It's mid-afternoon. Your eyes feel heavy, your focus is gone, and the coffee maker is calling your name again. Another cup helps for an hour, and then you're right back where you started, only now it's harder to sleep tonight.
 

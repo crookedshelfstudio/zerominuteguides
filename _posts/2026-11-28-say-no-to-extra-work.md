@@ -5,6 +5,7 @@ date: 2026-11-28 18:31:00 -0500
 preview: "If you always end up with the extra project, the weekend task, or the favor nobody else wanted, this one sentence will give you room to breathe."
 image: /assets/img/blog/say-no.jpg
 image_alt: "Watercolor of a cozy desk at night with a closed laptop, a calendar with a blank weekend, a pen resting on a notepad, and a speckled mug beside a small plant"
+topic: time
 ---
 Someone asks if you can take on one more thing. Before you've even thought about it, you hear yourself say, "Sure, no problem."
 

@@ -5,6 +5,7 @@ date: 2026-11-26 21:30:00 -0500
 preview: "That little rush when you hit Buy Now? It feels like progress, but it isn't. Here's why it happens, and a free one-week note that keeps money in your pocket."
 image: /assets/img/blog/buying-the-thing.jpg
 image_alt: "Watercolor of a cozy kitchen counter at night with supplement bottles, an unopened delivery box, a blank planner and a glowing phone"
+topic: money
 ---
 Can we talk about the little rush you get when you hit "Buy Now"?
 

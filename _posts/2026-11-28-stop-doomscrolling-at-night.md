@@ -5,6 +5,7 @@ date: 2026-11-28 18:13:00 -0500
 preview: "You meant to check one thing. An hour later, you're still scrolling. These small changes make it easier to put the phone down and actually rest."
 image: /assets/img/blog/stop-doomscrolling.jpg
 image_alt: "Watercolor of a bedside table at night with a phone charging face down, an open book, a glowing lamp, flowers, and a speckled mug with a sleepy face, moonlight in the window"
+topic: sleep
 ---
 You climb into bed and pick up your phone "just for a minute." One video leads to another. A headline leads to the comments. Suddenly it's an hour later, you feel worse than when you started, and you're more awake than ever.
 
