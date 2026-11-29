@@ -234,3 +234,7 @@ p { margin: 0 0 1em; }
 .video-topic { text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; font-weight: 700; color: var(--wood); margin: .9rem 0 0; }
 .small-link { font-size: .95rem; }
 .small-note { font-size: .9rem; color: #6b6b6b; }
+
+/* Video inside a blog post */
+.post-video { max-width: 320px; aspect-ratio: 9 / 16; margin: 1.25rem auto; }
+.post-video iframe { width: 100%; height: 100%; border: 0; border-radius: 10px; }
