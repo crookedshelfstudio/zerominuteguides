@@ -240,7 +240,7 @@ p { margin: 0 0 1em; }
 .post-video iframe { width: 100%; height: 100%; border: 0; border-radius: 10px; }
 
 /* Today's Small Step */
-.home-today { padding-bottom: 0; }
+.home-today { padding-bottom: 3rem; }
 .today-wrap { max-width: 900px; margin: 0 auto; }
 .today-card { display: grid; background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 14px rgba(60, 40, 20, .12); }
 .today-card[hidden] { display: none; }
@@ -253,3 +253,9 @@ p { margin: 0 0 1em; }
 .today-big .today-card { grid-template-columns: 1fr; }
 .today-big .today-card img { max-height: 420px; }
 .today-big .today-step { font-size: 1.8rem; }
+
+/* Keep the daily card and the mystery picture from lining up on wide screens */
+@media (min-width: 720px) {
+  .mystery-feature { grid-template-columns: 1fr 320px; }
+  .mystery-feature img { order: 2; }
+}
