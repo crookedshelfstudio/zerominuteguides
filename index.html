@@ -11,6 +11,7 @@ layout: default
       <a class="btn btn-light" href="{{ '/books/' | relative_url }}">See the Books</a>
       <a class="btn btn-outline-light" href="{{ '/free-checklist/' | relative_url }}">Get the Free Checklist</a>
     </p>
+    <p class="hero-watch"><a href="#meet-libby">&#9654; Say hi to Libby (40 seconds)</a></p>
   </div>
 </section>
 
@@ -51,10 +52,15 @@ layout: default
 {% include signup.html %}
 
 
-<section class="section">
+<section class="section" id="meet-libby">
   <div class="wrap">
     <div class="meet">
-      <img class="avatar" src="{{ '/assets/img/libby-portrait.jpg' | relative_url }}" alt="Libby, smiling, chin on her hand, in a cozy cardigan" width="640" height="640">
+      <figure class="welcome-video">
+        <video controls playsinline preload="none" poster="{{ '/assets/video/libby-welcome-poster.jpg' | relative_url }}" width="540" height="960">
+          <source src="{{ '/assets/video/libby-welcome.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>Tap to play (40 seconds). Yes, that's the AI version of me. The stories are all true.</figcaption>
+      </figure>
       <div>
         <h2>Meet Libby</h2>
         <p>Hi, I'm Libby. I work two full-time jobs, live with four opinionated dogs and a cat named Millie, and I may be the most tired woman in America. I write the books I wish someone had handed me.</p>

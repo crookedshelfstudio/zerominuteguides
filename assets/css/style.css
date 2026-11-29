@@ -211,3 +211,10 @@ p { margin: 0 0 1em; }
 .book-suggest img { width: 120px; margin: 0 auto; border-radius: 4px; box-shadow: 0 4px 12px rgba(60, 40, 20, .2); }
 .book-suggest h2 { margin: .2rem 0 .4rem; font-size: 1.4rem; }
 @media (min-width: 560px) { .book-suggest { grid-template-columns: 120px 1fr; } }
+
+/* Welcome video in Meet Libby */
+.welcome-video { margin: 0 auto; max-width: 240px; }
+.welcome-video video { width: 100%; height: auto; border-radius: var(--radius); background: var(--teal-dark); box-shadow: 0 6px 18px rgba(60, 40, 20, .22); }
+.welcome-video figcaption { font-size: .85rem; color: #6b6b6b; text-align: center; margin-top: .5rem; line-height: 1.35; }
+.hero-watch { margin: 1rem 0 0; }
+.hero-watch a { color: var(--cream); font-weight: 600; }
