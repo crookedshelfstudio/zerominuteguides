@@ -198,3 +198,16 @@ p { margin: 0 0 1em; }
 .suspect-line { font-style: italic; color: var(--wood-dark); }
 .mystery .feature { border-radius: var(--radius); margin: 0 0 1.5rem; }
 .mystery .feature.portrait { aspect-ratio: auto; width: auto; max-width: min(100%, 440px); margin-left: auto; margin-right: auto; display: block; }
+
+/* Homepage mystery feature */
+.home-mystery { background: var(--cream-deep); }
+.mystery-feature { display: grid; gap: 1.5rem; align-items: center; max-width: 900px; margin: 0 auto; }
+.mystery-feature img { width: 100%; max-width: 320px; margin: 0 auto; border-radius: var(--radius); box-shadow: 0 6px 18px rgba(60, 40, 20, .22); }
+.mystery-feature h2 { margin-top: .2rem; }
+@media (min-width: 720px) { .mystery-feature { grid-template-columns: 320px 1fr; } }
+
+/* Book suggestion at the end of blog posts */
+.book-suggest { display: grid; gap: 1.25rem; align-items: center; background: var(--white); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 2.5rem 0 1.5rem; box-shadow: 0 4px 14px rgba(60, 40, 20, .1); }
+.book-suggest img { width: 120px; margin: 0 auto; border-radius: 4px; box-shadow: 0 4px 12px rgba(60, 40, 20, .2); }
+.book-suggest h2 { margin: .2rem 0 .4rem; font-size: 1.4rem; }
+@media (min-width: 560px) { .book-suggest { grid-template-columns: 120px 1fr; } }

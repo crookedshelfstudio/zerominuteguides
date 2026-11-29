@@ -1,0 +1,17 @@
+{% comment %}Book suggestion at the end of a blog post, picked by the post's topic.{% endcomment %}
+{% case page.topic %}
+  {% when "time", "money", "home" %}{% assign suggest_num = 2 %}
+  {% when "sleep", "energy", "pets", "hard-days", "holidays" %}{% assign suggest_num = 1 %}
+  {% else %}{% assign suggest_num = nil %}
+{% endcase %}
+{% if suggest_num %}{% for book in site.data.books %}{% if book.number == suggest_num %}
+<aside class="book-suggest">
+  <img src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title }} by Libby Ashford" width="640" height="960">
+  <div>
+    <p class="kicker">Want more small steps like this?</p>
+    <h2>{{ book.title }}</h2>
+    <p>{{ book.subtitle }}. Twelve short chapters, each with one small step you can try this week.</p>
+    {% include buy-buttons.html %}
+  </div>
+</aside>
+{% endif %}{% endfor %}{% endif %}
