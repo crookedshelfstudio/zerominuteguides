@@ -18,13 +18,13 @@ social:
     live: true
   - name: Instagram
     url: "https://www.instagram.com/zerominuteguides"
-    live: true
+    live: false
   - name: TikTok
     url: "https://www.tiktok.com/@zerominuteguides"
-    live: true
+    live: false
   - name: Facebook
     url: "https://www.facebook.com/profile.php?id=61597272650011"
-    live: true
+    live: false
 
 # Sitemap for Google (GitHub Pages builds /sitemap.xml automatically)
 plugins:
