@@ -44,7 +44,7 @@ layout: default
     <div class="newest">
       {% if book.cover != "" %}<img class="cover" src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title }} by Libby Ashford" width="640" height="960">{% endif %}
       <div class="book-info">
-        <p class="book-number">Book {{ book.number }}</p>
+        <p class="book-number">{% if book.label %}{{ book.label }}{% else %}Book {{ book.number }}{% endif %}</p>
         <h3>{{ book.title }}</h3>
         {% if book.subtitle != "" %}<p class="subtitle">{{ book.subtitle }}</p>{% endif %}
         <p class="blurb">{{ book.blurb }}</p>

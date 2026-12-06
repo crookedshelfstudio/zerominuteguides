@@ -53,6 +53,6 @@ Tonight or tomorrow morning, take three minutes with your list:
 
 If you'd like the three groups printed and ready to fill in, grab the free [Realistic To-Do List](/free-checklist/). You can print it or type right on it. It comes with my All the Small Steps checklists, too.
 
-The whole method, with twelve small steps for the days it gets hard, is in my new book, *The Zero-Minute Method: How to Do Less, Live More, and Lose the Guilt*.
+The whole method, with twelve small steps for the days it gets hard, is in my new book, [*The Zero-Minute Method: How to Do Less, Live More, and Lose the Guilt*](/books/).
 
 Your to-do list is not a legally binding contract. You're allowed to change it.

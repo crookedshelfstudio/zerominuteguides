@@ -36,6 +36,24 @@
   release_date: ""
   coming_soon: false
 
+- number: 2.5
+  label: "A Zero-Minute Book"
+  title: "The Zero-Minute Method"
+  subtitle: "How to Do Less, Live More, and Lose the Guilt"
+  cover: /assets/img/books/method01-cover.jpg
+  blurb: >-
+    Your to-do list is not a legally binding contract. The Zero-Minute Method sorts
+    everything on your list into three groups: Must Do, Might Do, and Nobody Will Die
+    If I Don't. It takes about three minutes a day, with no new planner and no 5 a.m.
+    alarm. Twelve short, funny chapters show you how to shrink your list, let go of the
+    jobs nobody gave you, rest without earning it first, and put yourself back on your
+    own Must Do list.
+  note: "Kindle on Amazon now. The paperback is coming in a day or two."
+  kindle_link: "https://www.amazon.com/dp/B0HV1BJZ91"
+  paperback_link: ""
+  release_date: ""
+  coming_soon: false
+
 - number: 3
   title: "Too Cluttered to Find This"
   subtitle: "Small Steps to Tame the Mess When You Have Zero Time"
