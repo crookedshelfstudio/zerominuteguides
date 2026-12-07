@@ -11,6 +11,17 @@ description: "Zero-Minute How-To videos: one small, doable step in under a minut
     <p class="lead">One small step, in under a minute. Watch one with your coffee, try it tonight.</p>
   </div>
 
+  {% assign sr = site.data.sunday_reset %}
+  {% if sr.youtube_id and sr.youtube_id != "" %}
+  <article class="reset-feature">
+    <p class="video-topic">This week's Sunday Reset</p>
+    <h2>{{ sr.title }}</h2>
+    <div class="reset-frame"><iframe src="https://www.youtube-nocookie.com/embed/{{ sr.youtube_id }}" title="{{ sr.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <p>{{ sr.blurb }}</p>
+    <p class="small-link">A new episode every Sunday morning. <a href="https://www.youtube.com/@Zero-MinuteGuides" rel="noopener">Subscribe on YouTube</a> so you can find your way back.</p>
+  </article>
+  {% endif %}
+
   <div class="video-grid">
     {% for v in site.data.videos %}
     <article class="video-card">

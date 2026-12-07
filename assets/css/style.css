@@ -231,6 +231,10 @@ p { margin: 0 0 1em; }
 .video-card video, .video-frame { width: 100%; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px; background: var(--teal-dark); aspect-ratio: 9 / 16; height: auto; }
 .video-frame iframe { width: 100%; height: 100%; border: 0; border-radius: 8px; }
 .video-card h2 { font-size: 1.2rem; margin: .3rem 0 .4rem; }
+.reset-feature { background: var(--white); border-radius: var(--radius); padding: 1.25rem; box-shadow: 0 4px 14px rgba(60, 40, 20, .1); max-width: 860px; margin: 2rem auto; }
+.reset-feature h2 { font-size: 1.4rem; margin: .3rem 0 .8rem; }
+.reset-frame { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: var(--teal-dark); }
+.reset-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
 .video-topic { text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; font-weight: 700; color: var(--wood); margin: .9rem 0 0; }
 .small-link { font-size: .95rem; }
 .small-note { font-size: .9rem; color: #6b6b6b; }
