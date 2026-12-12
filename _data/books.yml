@@ -79,13 +79,11 @@
     professional to say what they're really thinking.</p>
     <p>Plus a <a href="/free-cheat-sheet/">free Professional Translation Cheat Sheet</a> for your desk.</p>
   blurb_html: true
-  note: "Coming soon to Kindle and paperback on Amazon."
-  soon_button: "Get the free cheat sheet"
-  soon_link: /free-cheat-sheet/
-  kindle_link: ""
-  paperback_link: ""
+  note: "Kindle and paperback on Amazon."
+  kindle_link: "https://www.amazon.com/dp/B0HVVBK18L"
+  paperback_link: "https://www.amazon.com/dp/B0HVVBL5MF"
   release_date: ""
-  coming_soon: true
+  coming_soon: false
 
 - number: 3
   title: "Too Cluttered to Find This"

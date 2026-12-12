@@ -2,6 +2,7 @@
 {% case page.topic %}
   {% when "time", "money", "home" %}{% assign suggest_num = 2 %}
   {% when "sleep", "energy", "pets", "hard-days", "holidays" %}{% assign suggest_num = 1 %}
+  {% when "work" %}{% assign suggest_num = 2.6 %}
   {% else %}{% assign suggest_num = nil %}
 {% endcase %}
 {% if suggest_num %}{% for book in site.data.books %}{% if book.number == suggest_num %}

@@ -23,8 +23,8 @@ description: "The free Realistic To-Do List and checklists, the Zero-Minute book
   </ul>
   <p><a class="text-link" href="{{ '/books/' | relative_url }}">See all the books</a></p>
 
-  {% assign topics = "Sleep and rest|Energy|Time and busy days|Home|Money|Pets|Hard days|Holidays" | split: "|" %}
-  {% assign slugs = "sleep|energy|time|home|money|pets|hard-days|holidays" | split: "|" %}
+  {% assign topics = "Sleep and rest|Energy|Time and busy days|Work|Home|Money|Pets|Hard days|Holidays" | split: "|" %}
+  {% assign slugs = "sleep|energy|time|work|home|money|pets|hard-days|holidays" | split: "|" %}
   {% for topic in topics %}
   {% assign slug = slugs[forloop.index0] %}
   {% assign posts_in = site.posts | where: "topic", slug %}
