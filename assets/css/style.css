@@ -270,3 +270,16 @@ p { margin: 0 0 1em; }
 /* Decorative vine between homepage sections */
 .vine-divider { display: flex; justify-content: center; margin: 2rem auto 0; }
 .vine-divider svg { max-width: 80%; height: auto; }
+
+/* Sign-up box: lead with the Realistic To-Do List */
+.signup-preview { width: 150px; height: auto; margin: 0 auto 1rem; border-radius: 6px; box-shadow: 0 6px 18px rgba(0,0,0,.25); transform: rotate(-2deg); }
+
+/* Small To-Do List card (homepage and after each blog post) */
+.todo-card { display: grid; grid-template-columns: 90px 1fr; gap: 1rem; align-items: center; background: var(--white); border-left: 6px solid var(--teal); border-radius: var(--radius); padding: 1rem 1.25rem; margin: 2rem auto; max-width: 900px; box-shadow: 0 4px 14px rgba(60, 40, 20, .1); }
+.todo-card img { width: 90px; height: auto; border-radius: 4px; box-shadow: 0 3px 10px rgba(0,0,0,.15); }
+.todo-card p { margin: .25rem 0; }
+.todo-card .kicker { margin: 0; }
+.todo-card-title { font-family: var(--heading); color: var(--teal-dark); font-size: 1.3rem; font-weight: 700; }
+.todo-card .btn { margin-top: .4rem; }
+@media (min-width: 720px) { .todo-card { grid-template-columns: 110px 1fr; } .todo-card img { width: 110px; } }
+.signup-tag { font-size: 1.15rem; color: var(--white); margin: 0 0 1rem; }
