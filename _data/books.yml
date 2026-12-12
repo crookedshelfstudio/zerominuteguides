@@ -54,6 +54,39 @@
   release_date: ""
   coming_soon: false
 
+- number: 2.6
+  label: "A Zero-Minute Guide"
+  title: "Too Professional to Say This"
+  subtitle: "The Art of Keeping Your Job When Your Inside Voice Has Other Plans"
+  cover: /assets/img/books/professional01-cover.jpg
+  blurb: >-
+    <p>Have you ever attended a meeting about productivity that kept you from being productive?</p>
+    <p>Have you ever been rewarded for finishing your work early with someone else's work?</p>
+    <p>Have you ever typed "Happy to help" while feeling no happiness whatsoever?</p>
+    <p>Congratulations. You've found your people.</p>
+    <p>In <em>Too Professional to Say This</em>, Libby Ashford, the most tired woman in America, takes a funny,
+    honest look at the everyday absurdities of working life: mandatory wellness meetings, "quick"
+    questions that eat an entire afternoon, deadlines that only move one way, and the emails we wisely
+    never send.</p>
+    <p>Inside each chapter:</p>
+    <ul>
+    <li>What I Wanted to Say, and What I Actually Said</li>
+    <li>Professional Translation Guides that turn your inside voice into something you can actually send</li>
+    <li>One Small Step that takes a few minutes or less</li>
+    <li>Quick Sanity Savers for the days work gets ridiculous</li>
+    </ul>
+    <p>No meetings. No homework. No color-coded tracker. Just a little sanity for people who are too
+    professional to say what they're really thinking.</p>
+    <p>Plus a <a href="/free-cheat-sheet/">free Professional Translation Cheat Sheet</a> for your desk.</p>
+  blurb_html: true
+  note: "Coming soon to Kindle and paperback on Amazon."
+  soon_button: "Get the free cheat sheet"
+  soon_link: /free-cheat-sheet/
+  kindle_link: ""
+  paperback_link: ""
+  release_date: ""
+  coming_soon: true
+
 - number: 3
   title: "Too Cluttered to Find This"
   subtitle: "Small Steps to Tame the Mess When You Have Zero Time"

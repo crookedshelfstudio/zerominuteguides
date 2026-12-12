@@ -1,12 +1,13 @@
 {% if book.coming_soon %}
-<article class="book-card soon">
+<article class="book-card soon{% if book.blurb_html %} soon-full{% endif %}">
   {% if book.cover != "" %}<img class="cover" src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title }} by Libby Ashford" width="640" height="960" loading="lazy">{% else %}<div class="soon-cover" aria-hidden="true"><span>Book {{ book.number }}</span></div>{% endif %}
   <div class="book-info">
-    <p class="badge">Coming soon &middot; Book {{ book.number }}</p>
+    <p class="badge">Coming soon &middot; {% if book.label %}{{ book.label }}{% else %}Book {{ book.number }}{% endif %}</p>
     {% if book.cover != "" %}<h3>{{ book.title }}</h3>
     {% if book.subtitle != "" %}<p class="subtitle">{{ book.subtitle }}</p>{% endif %}{% endif %}
-    <p class="blurb">{{ book.blurb }}</p>
-    <a class="btn" href="{{ '/free-checklist/' | relative_url }}">Sign up</a>
+    {% if book.blurb_html %}<div class="blurb">{{ book.blurb }}</div>{% else %}<p class="blurb">{{ book.blurb }}</p>{% endif %}
+    {% if book.note != "" %}<p class="note">{{ book.note }}</p>{% endif %}
+    <a class="btn" href="{% if book.soon_link %}{{ book.soon_link | relative_url }}{% else %}{{ '/free-checklist/' | relative_url }}{% endif %}">{% if book.soon_button %}{{ book.soon_button }}{% else %}Sign up{% endif %}</a>
   </div>
 </article>
 {% else %}
@@ -16,7 +17,7 @@
     <p class="book-number">{% if book.label %}{{ book.label }}{% else %}Book {{ book.number }}{% endif %}</p>
     <h3>{{ book.title }}</h3>
     {% if book.subtitle != "" %}<p class="subtitle">{{ book.subtitle }}</p>{% endif %}
-    <p class="blurb">{{ book.blurb }}</p>
+    {% if book.blurb_html %}<div class="blurb">{{ book.blurb }}</div>{% else %}<p class="blurb">{{ book.blurb }}</p>{% endif %}
     {% if book.note != "" %}<p class="note">{{ book.note }}</p>{% endif %}
     {% include buy-buttons.html %}
   </div>

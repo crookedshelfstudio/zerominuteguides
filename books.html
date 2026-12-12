@@ -12,7 +12,8 @@ description: "The Zero-Minute Guides: one short book a month for people with zer
     {% for book in books %}{% unless book.coming_soon %}
       {% include book-card.html %}
     {% endunless %}{% endfor %}
-    {% for book in books %}{% if book.coming_soon %}
+    {% assign soon_books = site.data.books | sort: "number" %}
+    {% for book in soon_books %}{% if book.coming_soon %}
       {% include book-card.html %}
     {% endif %}{% endfor %}
   </div>

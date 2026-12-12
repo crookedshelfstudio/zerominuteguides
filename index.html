@@ -47,7 +47,7 @@ layout: default
         <p class="book-number">{% if book.label %}{{ book.label }}{% else %}Book {{ book.number }}{% endif %}</p>
         <h3>{{ book.title }}</h3>
         {% if book.subtitle != "" %}<p class="subtitle">{{ book.subtitle }}</p>{% endif %}
-        <p class="blurb">{{ book.blurb }}</p>
+        {% if book.blurb_html %}<div class="blurb">{{ book.blurb }}</div>{% else %}<p class="blurb">{{ book.blurb }}</p>{% endif %}
         {% if book.note != "" %}<p class="note">{{ book.note }}</p>{% endif %}
         {% include buy-buttons.html %}
       </div>

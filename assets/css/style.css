@@ -97,6 +97,9 @@ p { margin: 0 0 1em; }
 .book-card.soon { text-align: center; }
 @media (min-width: 720px) { .book-card.soon { text-align: left; grid-template-columns: 260px 1fr; align-items: center; } .soon-cover { max-width: 160px; } }
 .book-card.soon .blurb { font-size: 1.25rem; }
+.book-card.soon.soon-full .blurb { font-size: 1rem; }
+.book-card .blurb p { margin: 0 0 .7rem; }
+.book-card .blurb ul { margin: 0 0 .7rem; padding-left: 1.2rem; }
 
 /* Signup */
 .signup { background: var(--wood); color: var(--cream); padding: 3rem 0; text-align: center; }
