@@ -25,6 +25,9 @@ social:
   - name: Facebook
     url: "https://www.facebook.com/profile.php?id=61597272650011"
     live: true
+  - name: Spotify (podcast)
+    url: "https://open.spotify.com/show/0B2tF5oWLB0f3ExHIFUFRD"
+    live: true
 
 # Sitemap for Google (GitHub Pages builds /sitemap.xml automatically)
 plugins:
