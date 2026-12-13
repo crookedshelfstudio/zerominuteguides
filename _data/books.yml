@@ -89,7 +89,35 @@
   title: "Too Cluttered to Find This"
   subtitle: "Small Steps to Tame the Mess When You Have Zero Time"
   cover: /assets/img/books/book03-cover.jpg
-  blurb: "Book 3 is on its way. Sign up to hear the day it's out."
+  blurb: >-
+    <p>Know you have it somewhere? Same.</p>
+    <p>If your counters have piles, your drawers have secrets, and your inbox has more emails
+    than you'll ever read, you're not lazy and you're not a failure. You're busy. This isn't a
+    book about matching bins or a spotless house by Sunday. Libby Ashford is still looking for
+    the TV remote too.</p>
+    <p>In twelve short, funny chapters, Libby shares a true story and one small step you can take
+    in ten minutes or less, like:</p>
+    <ul>
+    <li>The two-minute fix for the remote, the keys and the glasses that always wander off</li>
+    <li>The one bin that stops you from buying things you already own</li>
+    <li>How to tackle a drawer without ending up with a new mess on the bed</li>
+    <li>The Maybe Box, for everything you can't decide about yet</li>
+    <li>Three small habits for digital clutter: files, apps and an out-of-control inbox</li>
+    </ul>
+    <p>Every chapter also has Quick Clutter Cutters, mostly free and under a minute. The mess didn't
+    happen in a day. It gets smaller a few minutes at a time.</p>
+  blurb_html: true
+  note: "Kindle and paperback on Amazon."
+  kindle_link: "https://www.amazon.com/dp/B0HVWLCN9N"
+  paperback_link: "https://www.amazon.com/dp/B0HVWR6RQS"
+  release_date: ""
+  coming_soon: false
+
+- number: 4
+  title: "Too Worried to Enjoy This"
+  subtitle: "Small Steps to Quiet Your Mind When You Have Zero Time"
+  cover: ""
+  blurb: "Book 4 is on its way. Sign up to hear the day it's out."
   note: ""
   kindle_link: ""
   paperback_link: ""

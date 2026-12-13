@@ -1,6 +1,7 @@
 {% comment %}Book suggestion at the end of a blog post, picked by the post's topic.{% endcomment %}
 {% case page.topic %}
-  {% when "time", "money", "home" %}{% assign suggest_num = 2 %}
+  {% when "time", "money" %}{% assign suggest_num = 2 %}
+  {% when "home" %}{% assign suggest_num = 3 %}
   {% when "sleep", "energy", "pets", "hard-days", "holidays" %}{% assign suggest_num = 1 %}
   {% when "work" %}{% assign suggest_num = 2.6 %}
   {% else %}{% assign suggest_num = nil %}
