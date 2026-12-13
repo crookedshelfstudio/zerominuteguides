@@ -9,6 +9,7 @@ image: /assets/img/mystery/rosa.jpg
 image_alt: "Watercolor of Rosa, a cheerful baker with dark curly hair, laughing behind a counter full of muffins"
 description: "Chapter 3 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-2/
+next: /mystery/too-tired-for-murder/chapter-4/
 ---
 The next morning, Larkspur Lake did what small towns do when something terrible happens: it baked.
 
