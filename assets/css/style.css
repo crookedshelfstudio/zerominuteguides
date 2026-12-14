@@ -119,6 +119,9 @@ p { margin: 0 0 1em; }
 .avatar { width: 220px; height: 220px; margin: 0 auto; border-radius: 50%; object-fit: cover; }
 .avatar-large { width: 260px; height: 260px; margin: 0 auto 1.75rem; }
 .about .avatar-large { background: var(--white); }
+.home-pack { display: block; margin: 1rem 0 0; text-decoration: none; color: var(--teal-dark, #1f5f5b); font-weight: 600; font-size: .95rem; }
+.home-pack img { width: 100%; max-width: 420px; height: auto; border-radius: var(--radius); display: block; margin-bottom: .4rem; }
+.home-pack:hover span { text-decoration: underline; }
 .youtube-line { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--cream-deep); }
 
 /* Checklist */
