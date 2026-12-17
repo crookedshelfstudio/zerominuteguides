@@ -286,3 +286,16 @@ p { margin: 0 0 1em; }
 .todo-card .btn { margin-top: .4rem; }
 @media (min-width: 720px) { .todo-card { grid-template-columns: 110px 1fr; } .todo-card img { width: 110px; } }
 .signup-tag { font-size: 1.15rem; color: var(--white); margin: 0 0 1rem; }
+
+/* Free early copy feature (Too Worried to Enjoy This), homepage and Books page */
+.home-early { background: var(--white); }
+.early-feature { display: grid; gap: 1.5rem; align-items: center; max-width: 900px; margin: 0 auto; }
+.early-feature img { width: 100%; max-width: 260px; margin: 0 auto; border-radius: 6px; box-shadow: 0 8px 22px rgba(60, 40, 20, .25); }
+.early-feature h2 { margin-top: .2rem; margin-bottom: .2rem; }
+.early-feature .subtitle { font-style: italic; margin-top: 0; }
+.early-feature .kicker { color: #B4452F; }
+.books-early { margin: 1.5rem 0 2.5rem; padding: 1.5rem; border-radius: var(--radius); background: var(--white); box-shadow: 0 4px 14px rgba(60, 40, 20, .1); }
+@media (min-width: 720px) { .early-feature { grid-template-columns: 260px 1fr; } }
+.hero-ribbon { margin: 0 auto 1rem; }
+.hero-ribbon a { display: inline-block; background: #F9DA5F; color: #2B2623; padding: .45rem 1rem; border-radius: 999px; text-decoration: none; font-size: .98rem; box-shadow: 0 3px 10px rgba(0,0,0,.18); }
+.hero-ribbon a:hover { background: #FBE48A; }

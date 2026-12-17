@@ -5,6 +5,7 @@ layout: default
 <section class="hero">
   <div class="wrap hero-inner">
     <img class="hero-avatar" src="{{ '/assets/img/libby-portrait.jpg' | relative_url }}" alt="Libby, smiling, chin on her hand, in a cozy cardigan" width="640" height="640">
+    <p class="hero-ribbon"><a href="{{ '/early-readers/' | relative_url }}"><strong>New book:</strong> <em>Too Worried to Enjoy This</em>. Free early copies for the first 50 readers &rarr;</a></p>
     <h1>Self-help for people too tired for self-help.</h1>
     <p class="lead">Short, funny, doable books for people running on empty. No 5&nbsp;a.m. routines. No green smoothies. Just one small step at a time.</p>
     <p class="buttons">
@@ -12,6 +13,12 @@ layout: default
       <a class="btn btn-outline-light" href="{{ '/free-checklist/' | relative_url }}">Get My Free Realistic To-Do List</a>
     </p>
     <p class="hero-watch"><a href="#meet-libby">&#9654; Meet Libby (40 seconds)</a></p>
+  </div>
+</section>
+
+<section class="section home-early">
+  <div class="wrap">
+    {% include early-copy-feature.html %}
   </div>
 </section>
 
