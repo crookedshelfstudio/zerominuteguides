@@ -1,0 +1,8 @@
+<div class="kit-form">
+<!-- Kit inline form "Early Readers: Too Worried to Enjoy This": emails the advance copy (EPUB and locked PDF). Set the data-uid once the Kit form exists. -->
+{% if site.earlyreader_form_uid and site.earlyreader_form_uid != "" %}
+<script async data-uid="{{ site.earlyreader_form_uid }}" src="https://zero-minute-guides.kit.com/{{ site.earlyreader_form_uid }}/index.js"></script>
+{% else %}
+<div class="coming-soon-box"><p><strong>Sign-up opens very soon.</strong><br>Check back in a day or two.</p></div>
+{% endif %}
+</div>

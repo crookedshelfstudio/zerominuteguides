@@ -10,6 +10,7 @@ contact_email: hello@zerominuteguides.com
 
 # Email signup. Set to true once the Kit form code is pasted into _includes/kit-form.html
 signup_live: true
+earlyreader_form_uid: "eb0cc3bac4"   # Kit form for /early-readers/ (fill in once the Kit form exists)
 
 # Social links. Change "live: false" to "live: true" to show a link.
 social:

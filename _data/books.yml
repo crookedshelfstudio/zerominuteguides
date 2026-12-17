@@ -115,9 +115,11 @@
 
 - number: 4
   title: "Too Worried to Enjoy This"
-  subtitle: "Small Steps to Quiet Your Mind When You Have Zero Time"
-  cover: ""
-  blurb: "Book 4 is on its way. Sign up to hear the day it's out."
+  subtitle: "Small Steps to Stop Overthinking, Quiet Your Mind and Enjoy Your Life Again"
+  cover: "/assets/img/books/book04-cover.jpg"
+  blurb: "Up at 2 a.m. worrying again? Same. Out on Amazon in early January. Want it now? Get a free early copy."
+  soon_link: "/early-readers/"
+  soon_button: "Get a free early copy"
   note: ""
   kindle_link: ""
   paperback_link: ""
