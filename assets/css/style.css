@@ -308,3 +308,25 @@ p { margin: 0 0 1em; }
 .kit-form .formkit-form > div { padding: 20px !important; }
 .kit-form .formkit-header { margin: 0 0 10px !important; }
 .kit-form .formkit-header h2 { font-size: 1.6rem !important; line-height: 1.2 !important; margin: 0 !important; }
+
+/* Compact sign-up: the page itself says what the offer is, so Kit's own heading and intro are hidden
+   (the "one email when each new guide comes out" line moves to .form-note right under the form). */
+.kit-form-compact .formkit-header, .kit-form-compact .formkit-subheader { display: none !important; }
+.kit-form-compact .formkit-form > div { padding: 14px !important; }
+.kit-form-compact .formkit-guarantee { margin-top: 6px !important; }
+.form-box.kit-form-compact { margin-top: 1rem; }
+.form-note { font-size: .95rem; color: var(--muted); margin: .6rem 0 0; text-align: center; }
+
+/* Home hero: the free early copy offer and its form, on the first phone screen */
+.hero-offer { display: flex; gap: .9rem; align-items: center; text-align: left; max-width: 520px; margin: 1.2rem auto .8rem; }
+.hero-offer img { flex: 0 0 auto; width: 64px; height: auto; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+.hero-offer-kicker { margin: 0; color: #F9DA5F; font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
+.hero-offer-title { margin: .2rem 0 0; color: var(--white); font-size: 1.1rem; line-height: 1.35; font-weight: 600; }
+.hero-form { max-width: 520px; margin: 0 auto 1.8rem; }
+.hero-form .form-note { color: var(--cream); }
+.hero-form .formkit-form { border-radius: var(--radius) !important; }
+@media (max-width: 719px) {
+  .hero { padding-top: 1.5rem; }
+  .hero .hero-avatar { width: 96px; height: 96px; margin-bottom: .8rem; border-width: 3px; }
+  .hero h1 { font-size: 1.9rem; margin: 0; }
+}
