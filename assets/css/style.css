@@ -299,3 +299,12 @@ p { margin: 0 0 1em; }
 .hero-ribbon { margin: 0 auto 1rem; }
 .hero-ribbon a { display: inline-block; background: #F9DA5F; color: #2B2623; padding: .45rem 1rem; border-radius: 999px; text-decoration: none; font-size: .98rem; box-shadow: 0 3px 10px rgba(0,0,0,.18); }
 .hero-ribbon a:hover { background: #FBE48A; }
+
+/* Sign-up pages: picture beside the offer, form on the first screen */
+.offer-top { display: flex; gap: 1rem; align-items: center; margin: 0.5rem 0 0; }
+.offer-top img { flex: 0 0 auto; width: 110px; height: auto; border-radius: var(--radius); box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.offer-top .lead { margin: 0; }
+@media (min-width: 640px) { .offer-top img { width: 160px; } }
+.kit-form .formkit-form > div { padding: 20px !important; }
+.kit-form .formkit-header { margin: 0 0 10px !important; }
+.kit-form .formkit-header h2 { font-size: 1.6rem !important; line-height: 1.2 !important; margin: 0 !important; }
