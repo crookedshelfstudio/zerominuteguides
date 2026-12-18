@@ -9,6 +9,7 @@ image: /assets/img/mystery/meet-the-pack.jpg
 image_alt: "Watercolor of Viv laughing on her porch steps, hugging a Golden Retriever and a German Shepherd with a tennis ball, a small dog barking in her lap, a puppy chewing paper, and a tabby cat on the rail"
 description: "Chapter 4 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-3/
+next: /mystery/too-tired-for-murder/chapter-5/
 ---
 Viv didn't sleep much that night. Every time she closed her eyes, she heard Graham Pemberton's voice drifting out of the bookshop door.
 
