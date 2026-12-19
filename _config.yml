@@ -29,6 +29,9 @@ social:
   - name: Spotify (podcast)
     url: "https://open.spotify.com/show/0B2tF5oWLB0f3ExHIFUFRD"
     live: true
+  - name: Sunday Letter (Substack)
+    url: "https://libbyashford.substack.com"
+    live: true
 
 # Sitemap for Google (GitHub Pages builds /sitemap.xml automatically)
 plugins:
