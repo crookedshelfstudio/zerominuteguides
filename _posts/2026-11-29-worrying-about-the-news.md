@@ -29,7 +29,7 @@ When a worry keeps running laps in your head, grab a sticky note and write it do
 
 A worry is huge in your head. On a sticky note, it's a few words. Here's a 40-second video of this one:
 
-<div class="post-video"><iframe src="https://www.youtube-nocookie.com/embed/kTe5EYJDuzY" title="Can't Stop Worrying? Try This 2-Minute Trick" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<div class="post-video"><iframe src="https://www.youtube-nocookie.com/embed/kTe5EYJDuzY" title="Can't Turn Your Brain Off? One Small Thing That Helps" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 
 ## 4. Ask, "Can I do anything about this today?"
 
