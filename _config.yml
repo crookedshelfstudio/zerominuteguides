@@ -22,7 +22,7 @@ social:
     live: true
   - name: TikTok
     url: "https://www.tiktok.com/@zerominuteguides"
-    live: false
+    live: true
   - name: Facebook
     url: "https://www.facebook.com/profile.php?id=61597272650011"
     live: true
