@@ -32,13 +32,13 @@ When everything goes wrong, the to-do list can feel even heavier. So write a sho
 
 Giving yourself permission to skip a few things can bring surprising relief.
 
-## Step 4: Find one thing that went okay
+## Step 4: Notice one thing that helped
 
-Even on a bad day, something usually went at least a little bit right. Your dog was happy to see you. A friend sent a funny text. You got through it. Write down one thing, however small. It helps your mind remember that the day wasn't all bad.
+If you can, notice one small thing that helped you get through it. Your dog at the door. A funny text. Getting home. If nothing comes to mind tonight, skip this one. Some days are just bad, and that's allowed.
 
 ## Step 5: Leave yourself a kind note
 
-Grab a sticky note and write something kind to yourself for tomorrow. Something like "This too shall pass," "You're doing better than you think," or "Tomorrow is a new day." Put it where you'll see it first thing in the morning.
+Grab a sticky note and write something kind to yourself for tomorrow. Something like "You got through today," "You're doing better than you think," or "Tomorrow, just the next small thing." Put it where you'll see it first thing in the morning.
 
 It might feel silly. It also really helps.
 

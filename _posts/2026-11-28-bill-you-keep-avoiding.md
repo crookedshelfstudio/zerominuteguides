@@ -2,14 +2,16 @@
 layout: post
 title: "How to Deal With a Bill You've Been Avoiding"
 date: 2026-11-28 18:37:00 -0500
-preview: "That envelope you keep moving from pile to pile? Avoiding it makes it heavier. Here's a gentle, step-by-step way to finally handle it."
+preview: "That envelope you keep moving from pile to pile? Here's a gentle way to open it, find your options, and take one next step."
 image: /assets/img/blog/avoided-bill.jpg
 image_alt: "Watercolor of a cozy table with an opened envelope, a calculator, a pen, a wall calendar with one date circled, and a speckled mug with a sleepy face under a warm lamp"
 topic: money
 ---
 It's sitting on the counter. Or in a drawer. Or at the bottom of your inbox. You know exactly what it is, and every time you see it, your stomach drops a little. So you move it somewhere else and tell yourself you'll deal with it later.
 
-If you've been avoiding a bill, you're not irresponsible. You're human. Money worries are some of the hardest things to face, especially when you're already stretched thin. But the dread of not knowing is often worse than the bill itself, and many problems have more options than we expect.
+If you've been avoiding a bill, you're not irresponsible. You're human. Money worries are some of the hardest things to face, especially when you're already stretched thin.
+
+If the real problem is that there isn't enough money right now, these steps won't change that, and I won't pretend they will. They just help you find out what your options are, so the dread has less room to grow. Many bills have more options than we expect.
 
 Here's a gentle way to handle it.
 

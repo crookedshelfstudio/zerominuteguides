@@ -17,7 +17,9 @@ If you're the reliable one, the person everyone knows will come through, this ha
 
 Most of us don't say yes because we want to. We say yes because saying no in the moment feels awkward. We don't want to disappoint anyone. We don't want to look unhelpful. And when someone's waiting for an answer, "yes" is the fastest way to end the uncomfortable pause.
 
-The problem isn't that you're too nice. It's that you're deciding on the spot, under a little bit of pressure. Change that, and everything gets easier.
+The problem isn't that you're too nice. It's that you're deciding on the spot, under a little bit of pressure. Change that, and it gets a little easier.
+
+And if your job doesn't really let you say no right now, that's not a failure on your part. The pause still helps, because it gives you a minute to ask for a later deadline or for help with the rest.
 
 ## The five-second pause
 
@@ -25,7 +27,7 @@ Here's a sentence that buys you time without saying no:
 
 **"Let me check and get back to you."**
 
-That's all. It's polite, it's professional, and it works almost anywhere: at work, with family, with friends, with the school fundraiser.
+That's all. It's polite, it's professional, and it works in a lot of places: at work, with family, with friends, with the school fundraiser.
 
 It gives you a few minutes (or a day) to ask yourself the real questions:
 

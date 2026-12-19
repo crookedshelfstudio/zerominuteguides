@@ -2,20 +2,20 @@
 layout: post
 title: "An Easy Bedtime Routine for Adults Who Can't Fall Asleep"
 date: 2026-11-28 17:00:00 -0500
-preview: "Exhausted all day, wide awake at night? You don't need a 12-step routine. Start with one change your body will thank you for within a week."
+preview: "Exhausted all day, wide awake at night? You don't need a 12-step routine. Here's one small change that helps a lot of people, and what to do if it doesn't."
 image: /assets/img/blog/bedtime-routine.jpg
 image_alt: "Watercolor of a calm bedroom at night with soft moonlight through the window, a turned-down bed, a phone face down and charging, and a speckled mug on the nightstand"
 topic: sleep
 ---
 You're tired all day. You can barely keep your eyes open in the afternoon. Then you finally get into bed, and your brain decides it's time to replay every awkward conversation you've ever had.
 
-If you're dragging through the day and then lying awake at night, you're not alone, and you don't need a complicated routine to fix it. You don't need candles, a special tea, and an hour of stretching. Most of us don't have an hour. Here's where to start instead.
+If you're dragging through the day and then lying awake at night, you're not alone, and you don't need a complicated routine to start. You don't need candles, a special tea, and an hour of stretching. Most of us don't have an hour. Here's where to start instead.
 
 ## Start with one thing: the same lights-out time
 
 Of all the sleep advice out there, this one does the most with the least effort: **pick one lights-out time and keep it for a week.** Same time every night, including weekends.
 
-Your body runs on a clock. When bedtime moves around, your body never quite knows when to start winding down. Keep the time steady, and within a few nights your body starts getting sleepy on its own, right on schedule.
+Your body runs on a clock. When bedtime moves around, your body never quite knows when to start winding down. Keep the time steady, and for a lot of people, the body starts getting sleepy a little more on schedule.
 
 Pick a time you can actually keep. If you usually get to bed at midnight, don't jump to 9:30. Try 11:30 and see how it goes.
 
