@@ -9,9 +9,9 @@ topic: holidays
 ---
 It's the last week before Christmas, and your list keeps growing. Wrap the gifts. Bake the cookies. Clean the guest room. Send the cards. Find the good tablecloth. Buy one more present for the cousin who might show up.
 
-Every year it feels like the whole holiday depends on you getting all of it done. It doesn't. Most of that list is optional, even if it doesn't feel that way at 10 p.m. with the tape running out.
+Every year it feels like the whole holiday depends on you getting all of it done. It doesn't. Most of that list is optional, even if it doesn't feel that way at 10 p.m. when you're still wrapping presents.
 
-Here's a five-minute way to find out which parts really matter.
+Here's a five-minute way to sort out what really needs doing and what you can let go.
 
 ## Sort the list into three groups
 
