@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Too Much to Do Before Christmas? How to Shorten Your Holiday To-Do List"
-date: 2026-12-21 10:00:00 -0500
+date: 2026-12-21 10:15:00 -0500
 preview: "Four days left and a holiday to-do list that would take four weeks? Sort it into three groups and see how much you can quietly let go."
 image: /assets/img/blog/holiday-to-do-list.jpg
 image_alt: "Watercolor of a kitchen table at night before Christmas: a to-do list with three items ticked off, a pencil, a plate of iced cookies, gift bags with tissue paper, a speckled mug with a sleepy face and a small lit tree by a snowy window"
