@@ -1,7 +1,7 @@
 # Zero-Minute How-To videos, newest first.
 # Each video plays from the website copy in /assets/video/ until youtube_id is filled in;
 # then it plays from YouTube (so views count on the channel).
-- title: "Overwhelmed? Do This Before You Add Anything New"
+- title: "Overwhelmed? Take One Thing Off Your Plate First"
   topic: Time
   blurb: "Before you add one more thing, take one thing off. A two-minute question that gives you time back."
   file: /assets/video/howto-overwhelm.mp4
@@ -10,7 +10,7 @@
   post_title: "How to Stop Procrastinating When You're Overwhelmed"
   youtube_id: "AeisJlkTclo"
 
-- title: "Can't Stop Worrying? Try This 2-Minute Trick"
+- title: "Can't Turn Your Brain Off? One Small Thing That Helps"
   topic: Hard days
   blurb: "Worries running laps in your head? Put one on paper, and let your brain set it down."
   file: /assets/video/howto-worry.mp4
@@ -19,7 +19,7 @@
   post_title: "Can't Turn Your Brain Off at Night? Start Here"
   youtube_id: "kTe5EYJDuzY"
 
-- title: "Can't Sleep? Try This Free Trick Tonight"
+- title: "Exhausted but Can't Sleep? Try One Bedtime for a Week"
   topic: Sleep
   blurb: "One lights-out time, seven nights in a row. Free, and it takes zero extra minutes."
   file: /assets/video/howto-sleep.mp4
