@@ -13,6 +13,22 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
   <meta property="og:image" content="{{ site.url }}{{ page.image | default: '/assets/img/books/book01-cover.jpg' }}">
+  {% if page.layout == "post" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ page.preview | default: site.description | strip_html | strip_newlines | jsonify }},
+    {% assign ld_image = page.image | default: '/assets/img/books/book01-cover.jpg' %}"image": {{ site.url | append: ld_image | jsonify }},
+    "datePublished": "{{ page.date | date_to_xmlschema }}",
+    "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+    "author": { "@type": "Person", "name": "Libby Ashford", "url": "{{ site.url }}/about/" },
+    "publisher": { "@type": "Organization", "name": "Zero-Minute Guides", "url": "{{ site.url }}/" },
+    "mainEntityOfPage": "{{ site.url }}{{ page.url }}"
+  }
+  </script>
+  {% endif %}
   <meta name="theme-color" content="#0F5C63">
   <link rel="icon" type="image/png" href="{{ '/assets/img/favicon-libby.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon-libby.png' | relative_url }}">
