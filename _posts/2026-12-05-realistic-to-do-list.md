@@ -23,6 +23,8 @@ Every item on your list goes into one of three groups.
 
 **Nobody Will Die If I Don't.** Things you can let go of today without guilt. Folding the towels the minute they're dry. Making the bed you're getting back into tonight. Answering a group text with a thumbs-up. These are the jobs that only feel required.
 
+<img src="/assets/img/blog/lola-unmade-bed.jpg" width="1000" height="1000" loading="lazy" style="display:block;width:100%;max-width:480px;height:auto;margin:1.75rem auto;border-radius:12px" alt="Illustration of a Golden Retriever smiling in her sleep on an unmade bed. The text reads: I stopped making the bed. Nothing happened. Lola says it's comfier this way.">
+
 ## One question does most of the sorting
 
 When you're not sure where something goes, ask:
