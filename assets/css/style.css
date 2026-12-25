@@ -330,3 +330,8 @@ p { margin: 0 0 1em; }
   .hero .hero-avatar { width: 96px; height: 96px; margin-bottom: .8rem; border-width: 3px; }
   .hero h1 { font-size: 1.9rem; margin: 0; }
 }
+
+/* Planner sales page */
+.planner-pages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.planner-pages img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 6px 18px rgba(60, 40, 20, .2); }
+@media (min-width: 860px) { .planner-pages { grid-template-columns: repeat(4, 1fr); } }

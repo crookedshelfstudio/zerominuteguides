@@ -25,6 +25,12 @@ If you sign up on this site, your email address is collected and stored by Kit, 
 
 We never sell or share your email address. Kit's own privacy policy covers how they store it.
 
+## Buying the planner
+
+When you buy from us, checkout happens on Gumroad, not on this site. Gumroad collects your payment and email so it can take your order and send your download. We can see your email address and what you bought, but never your full card number. Gumroad's own privacy policy covers how they handle your information.
+
+What you write in your planner stays with you. We never see it.
+
 ## Unsubscribe anytime
 
 Every email has an unsubscribe link at the bottom. Click it and you're off the list. No hard feelings.

@@ -33,6 +33,9 @@ social:
     url: "https://libbyashford.substack.com"
     live: true
 
+# Gumroad link for the planner page (leave blank until the product is live)
+planner_url: "https://libbyashford.gumroad.com/l/where-is-everything"
+
 # Sitemap for Google (GitHub Pages builds /sitemap.xml automatically)
 plugins:
   - jekyll-sitemap
