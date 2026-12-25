@@ -29,6 +29,25 @@
   }
   </script>
   {% endif %}
+  {% if page.permalink == "/about/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "{{ site.url }}/about/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "{{ site.url }}/about/#libby-ashford",
+      "name": "Libby Ashford",
+      "jobTitle": "Author",
+      "description": {{ page.description | jsonify }},
+      "url": "{{ site.url }}/about/",
+      "image": "{{ site.url }}/assets/img/libby-portrait.jpg",
+      "sameAs": [{% assign live_links = site.social | where: "live", true %}{% for s in live_links %}{{ s.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    }
+  }
+  </script>
+  {% endif %}
   <meta name="theme-color" content="#0F5C63">
   <link rel="icon" type="image/png" href="{{ '/assets/img/favicon-libby.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon-libby.png' | relative_url }}">
