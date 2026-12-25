@@ -29,7 +29,7 @@ social:
   - name: Spotify (podcast)
     url: "https://open.spotify.com/show/0B2tF5oWLB0f3ExHIFUFRD"
     live: true
-  - name: Sunday Letter (Substack)
+  - name: Substack
     url: "https://libbyashford.substack.com"
     live: true
 
