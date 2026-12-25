@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "Lost Your Keys Again? Give Them a Place to Land"
+title: "How to Stop Losing Your Keys"
 date: 2026-12-12 20:00:00 -0500
-preview: "Keys, glasses, the remote: the same few things go missing over and over. A two-minute landing spot by the door can end the daily hunt."
+last_modified_at: 2026-12-25 12:30:00 -0500
+preview: "Keep losing your keys, your glasses or the remote? A two-minute landing spot by the door can end the daily hunt."
 image: /assets/img/blog/stop-losing-your-keys.jpg
 image_alt: "Watercolor of a cozy entryway at night: a lamp-lit wooden table by the front door with a bowl holding keys and glasses, a TV remote in a small woven basket, a leash on a wall hook, and the moon in the door window"
 topic: home
@@ -11,7 +12,7 @@ You're already running late. Your shoes are on, your bag's on your shoulder, and
 
 So you start the search. Coat pockets. The kitchen counter. Yesterday's jeans. The couch cushions, just in case. Ten minutes later they turn up somewhere that makes no sense at all, and now you're even later.
 
-If this happens to you more than once a week, you're in good company. And it's not because you're careless. It's because your keys don't have a home.
+If you keep losing your keys, you're in good company. And it's not because you're careless. It's because your keys don't have a home. The way to stop losing them is to give them one.
 
 ## Why the Same Things Keep Going Missing
 

@@ -1,15 +1,16 @@
 ---
 layout: post
-title: "A Simple Sticky Note System for People Who Lose Their Sticky Notes"
+title: "How to Organize Sticky Notes When You Keep Losing Them"
 date: 2026-11-28 18:29:00 -0500
-preview: "Notes on the fridge, the mirror, the laptop, and the bottom of your bag? Here's an easy way to keep reminders in one place so they actually remind you."
+last_modified_at: 2026-12-25 12:30:00 -0500
+preview: "Notes on the fridge, the mirror, the laptop, and the bottom of your bag? Here's a simple way to organize sticky notes so they actually remind you."
 image: /assets/img/blog/sticky-notes.jpg
 image_alt: "Watercolor of a cozy kitchen table at night with a stack of pastel sticky notes, a phone showing a calendar, a sleepy-faced speckled mug, a wall clock, and a moonlit window"
 topic: time
 ---
 There's one on the fridge. Two on the bathroom mirror. Several on your laptop. One fell behind the desk, and another is stuck to the bottom of your bag. Each one was important when you wrote it. Now you can't remember which ones still matter, and the reminder you really need is nowhere to be found.
 
-Sticky notes are wonderful: quick, colorful, and right there when a thought hits. But when they're everywhere, they stop being reminders and start being clutter. The fix isn't to stop using them. It's to give them a home.
+Sticky notes are wonderful: quick, colorful, and right there when a thought hits. But when they're everywhere, they stop being reminders and start being clutter. You don't have to stop using them. The easiest way to organize sticky notes is to give them all one home.
 
 ## Pick one home for your notes
 

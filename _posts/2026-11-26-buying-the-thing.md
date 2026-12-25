@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "Buying the Thing Isn't Doing the Thing"
+title: "How to Stop Impulse Buying When You're Tired"
 date: 2026-11-26 21:30:00 -0500
-preview: "That little rush when you hit Buy Now? It feels like progress, but it isn't. Here's why it happens, and a free one-week note that keeps money in your pocket."
+last_modified_at: 2026-12-25 12:30:00 -0500
+preview: "That little rush when you hit Buy Now feels like progress, but it isn't. Here's why impulse buying happens when you're tired, and a free one-week note that helps you stop."
 image: /assets/img/blog/buying-the-thing.jpg
 image_alt: "Watercolor of a cozy kitchen counter at night with supplement bottles, an unopened delivery box, a blank planner and a glowing phone"
 topic: money
@@ -11,9 +12,11 @@ Can we talk about the little rush you get when you hit "Buy Now"?
 
 You know the one. You're tired, it's late, and something on your screen promises to fix the exact thing that's wrong with you. Better sleep. More energy. A calmer brain. You click, and for about thirty seconds you feel like you've got your life together.
 
-Then the box shows up, and the feeling doesn't come with it.
+Then the box shows up, and the feeling doesn't come with it. Buying the thing isn't doing the thing.
 
-## Why it feels so good
+If you're trying to stop impulse buying, you don't need more willpower at 11 p.m. You need somewhere to put the urge until you've had some sleep.
+
+## Why impulse buying feels so good
 
 When you're running on empty, real change looks expensive. Not in dollars, in energy. Going to bed earlier means giving something up. Moving more means finding time you don't have. Saying no means disappointing somebody.
 
@@ -30,7 +33,7 @@ And it isn't just supplements. Maybe for you it's:
 
 If any of those made you wince, welcome. You're in good company here.
 
-## The one-week note
+## How to stop: the one-week note
 
 Here's the habit that's helped me most, and it costs nothing.
 

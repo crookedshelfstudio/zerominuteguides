@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "When a 'Quick Question' Eats Your Whole Afternoon"
+title: "How to Stop Constant Interruptions at Work Without Being Rude"
 date: 2026-12-12 11:45:00 -0500
-preview: "\"Got a second?\" rarely means a second. Here are small, friendly ways to protect your time at work without seeming unhelpful."
+last_modified_at: 2026-12-25 12:30:00 -0500
+preview: "\"Got a second?\" rarely means a second. Here are friendly ways to handle interruptions at work and protect your time without seeming unhelpful."
 image: /assets/img/blog/quick-question-at-work.jpg
 image_alt: "Watercolor of a cozy desk in late afternoon: a wall clock showing nearly five, a tall stack of papers and folders, a laptop, a speckled mug with a sleepy face and a houseplant by a sunny window"
 topic: work
@@ -14,6 +15,8 @@ It sounds so harmless. A coworker leans in, smiles, and asks a quick question. Y
 Three hours later, you're digging through old files, waiting on someone who's out to lunch, and wondering where your own work went. The question was quick. The answer was not.
 
 If you're the kind of person people come to, this happens a lot. And it's not because you're doing anything wrong. It's because you're helpful, and helpful people get asked.
+
+You probably can't stop every interruption at work, but you can keep a quick question from eating your whole afternoon. Here's how to do it without being rude.
 
 ## Why "Quick" Rarely Is
 

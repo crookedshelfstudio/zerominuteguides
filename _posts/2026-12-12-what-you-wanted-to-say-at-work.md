@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "What You Wanted to Say at Work vs. What You Actually Said"
+title: "How to Say It Professionally (When You're Thinking Something Else)"
 date: 2026-12-12 11:40:00 -0500
-preview: "Your inside voice has opinions about that meeting. Here's how to turn them into words that keep the peace and your paycheck, plus a free cheat sheet for your desk."
+last_modified_at: 2026-12-25 12:30:00 -0500
+preview: "What you wanted to say at work vs. what you can actually send. Here's how to say 'that's not my job' and 'I already sent this' professionally, plus a free cheat sheet."
 image: /assets/img/blog/what-you-wanted-to-say-at-work.jpg
 image_alt: "Watercolor of a cozy desk at night: a laptop with a blank email, a speckled mug with a sleepy face, a yellow sticky note with a doodled frowny face, a pen, houseplants and a moonlit window"
 topic: work
@@ -13,7 +14,7 @@ Someone schedules a meeting about saving time. A "quick" request lands at 4:55 o
 
 Then your professional self steps in, takes the keyboard, and types, "Happy to help!"
 
-If that sounds familiar, you're not difficult. You're human, and you're tired. The good news is that there's a middle ground between saying exactly what you think and swallowing it all day. It's called translation.
+If that sounds familiar, you're not difficult. You're human, and you're tired. The good news is that there's a middle ground between saying exactly what you think and swallowing it all day. It's called translation, and it's how you say things professionally without pretending you're thrilled.
 
 ## Why Translation Helps
 
@@ -23,7 +24,7 @@ But saying exactly what you think isn't great for your career either. Translatio
 
 The goal isn't to be fake. It's to be heard without causing a problem you'll have to clean up later.
 
-## Five Translations to Keep Handy
+## How to Say Five Things Professionally
 
 Here are a few real-life examples. The inside voice is on the left. The version you can actually send is on the right.
 

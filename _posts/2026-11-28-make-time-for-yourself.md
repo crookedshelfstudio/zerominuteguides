@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "15 Minutes for You: Making Time When Your Schedule Is Full"
+title: "How to Make Time for Yourself When You're Busy"
 date: 2026-11-28 18:21:00 -0500
-preview: "If you're always last on your own list, you don't need a free afternoon. You need 15 minutes, a calendar, and one small promise to yourself."
+last_modified_at: 2026-12-25 12:30:00 -0500
+preview: "Always last on your own list? You don't need a free afternoon to make time for yourself. You need 15 minutes, a calendar, and one small promise."
 image: /assets/img/blog/time-for-yourself.jpg
 image_alt: "Watercolor of a cozy reading nook by a window at dusk with an armchair, a folded blanket, an open book, a small potted plant, and a speckled mug on a side table"
 topic: time
@@ -11,7 +12,7 @@ Your calendar is full of other people. Work meetings. Appointments. School thing
 
 If you keep promising yourself you'll take a break "when things calm down," you probably already know how that goes. Things don't calm down. They just change shape.
 
-The good news is that you don't need a free afternoon to take care of yourself. You need a little time that's actually protected. Here's how to find it.
+The good news is that you don't need a free afternoon to make time for yourself. You need about 15 minutes that nobody else gets to use. Here's how to find them, even when you're busy.
 
 ## Treat yourself like an appointment
 
