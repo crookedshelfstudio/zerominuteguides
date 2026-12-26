@@ -4,7 +4,7 @@ title: "Too Tired for Murder, Chapter 3: The Nephew"
 chapter: 3
 chapter_title: "The Nephew"
 permalink: /mystery/too-tired-for-murder/chapter-3/
-image: /assets/img/mystery/ch3-the-nephew.jpg
+image: /assets/img/mystery/ch3-the-nephew-2.jpg
 image_alt: "Watercolor of Viv on a leafy sidewalk with two small dogs: one barks at a well-dressed man on the phone in the bookshop doorway, and the other sniffs a lamppost"
 description: "Chapter 3 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-2/
@@ -12,19 +12,19 @@ next: /mystery/too-tired-for-murder/chapter-4/
 ---
 The next morning, Larkspur Lake did what small towns do when something terrible happens: it baked.
 
-By seven o'clock, the Rise & Shine had sold out of everything with cinnamon in it, because cinnamon reminded people of Walter. By eight, the church ladies had organized a casserole schedule for a man who no longer needed casseroles. By nine, there was a jar on the bakery counter labeled FLOWERS FOR WALTER in Rosa's loopy handwriting, already stuffed with fives and ones.
+By seven o'clock, the Rise & Shine had sold out of everything with cinnamon in it, because cinnamon reminded people of Walter. By eight, the church ladies had made a casserole schedule, with a different name signed up to cook each night. Nobody had stopped to ask who was going to eat them. By nine, there was a jar on the bakery counter labeled FLOWERS FOR WALTER in Rosa's loopy handwriting, already stuffed with fives and ones.
 
-Viv worked the register in a fog. She'd slept badly, dreaming about folded glasses and empty cubbies and a man in a hat who kept turning around just before she could see his face.
+Viv worked the register in a fog. She'd slept badly, dreaming about folded glasses and empty cubbies and a man in a hat who kept turning away just before she could see his face.
 
 "You look terrible," Rosa told her kindly, handing her a coffee.
 
 "Thank you."
 
-"I mean it with love. You look like a raccoon who's been up all night doing taxes."
+"I mean it with love. You look like you've been up all night doing somebody's taxes."
 
 "Felt like it," Viv said. She lowered her voice. "Rosa, I need to tell you about Walter's glasses."
 
-But before she could, the bell over the door rang, and the whole bakery went quiet.
+But before she could say another word, the bell over the door rang, and the whole bakery went silent.
 
 The man in the doorway was maybe forty-five, tall, and handsome in the polished way of people who own more than one good coat. His dark hair had just the right amount of silver. His scarf was cashmere. His shoes had clearly never stepped in a puddle in their life. He paused when he saw the jar for Walter on the counter.
 
@@ -41,6 +41,8 @@ Viv, who had been quietly refilling the napkin holder, stopped.
 Around noon.
 
 She'd been in the shop at a quarter to eleven yesterday morning. And Walter's rolltop desk had already been open, the cubbies already empty.
+
+So if Graham was telling the truth, somebody else had cleaned out that desk before he ever got to town. And if he wasn't, she'd have liked to know why.
 
 "I'm staying at the little rental cottage on Birch Lane," Graham went on, "just until things are settled. The police have cleared the shop, and the attorney handling Walter's affairs has arranged for me to check on the premises. The shop..." He swallowed. "Uncle Walter loved that shop more than anything. I want to keep it alive. I owe him that."
 
@@ -76,7 +78,7 @@ Graham thanked him warmly, and Gil set his hat on his head, squared the napkin o
 
 ---
 
-Viv came home at one-fifteen to find Daisy stretched across the doorway, her tail thumping against the floor. Biscuit had got hold of the corner of an envelope from the electric company. Viv appreciated the sentiment, if not the execution.
+Viv came home at one-fifteen to find Daisy stretched across the doorway, her tail thumping against the floor. Biscuit had gotten hold of the corner of an envelope from the electric company. Viv appreciated the sentiment, if not the execution.
 
 There was a note from Tyler on the counter, written on the back of a bakery receipt: ALL WALKED. bruno found a dead frog. we did not keep it.
 
