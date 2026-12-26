@@ -6,6 +6,8 @@ chapter_title: "Folded Glasses"
 permalink: /mystery/too-tired-for-murder/chapter-2/
 image: /assets/img/mystery/ch2-folded-glasses.jpg
 image_alt: "Watercolor of round tortoiseshell reading glasses, folded and lying flat on a worn bookshop counter, beside a dish of cinnamon sticks and a muffin in a white paper bag"
+audio: /assets/audio/mystery/too-tired-for-murder-chapter-2.mp3
+audio_length: "about 9 minutes"
 description: "Chapter 2 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-1/
 next: /mystery/too-tired-for-murder/chapter-3/
