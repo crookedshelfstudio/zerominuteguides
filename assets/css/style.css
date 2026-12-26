@@ -305,6 +305,16 @@ p { margin: 0 0 1em; }
 .offer-top img { flex: 0 0 auto; width: 110px; height: auto; border-radius: var(--radius); box-shadow: 0 2px 10px rgba(0,0,0,.12); }
 .offer-top .lead { margin: 0; }
 @media (min-width: 640px) { .offer-top img { width: 160px; } }
+
+/* Free list page: big picture of the printable next to the sign-up */
+.offer-big > h1 { margin-bottom: .4em; }
+.offer-big > img { width: 100%; max-width: 235px; margin: 0 auto 1rem; border-radius: var(--radius); box-shadow: 0 4px 18px rgba(0,0,0,.16); }
+@media (min-width: 860px) {
+  .offer-big { display: grid; grid-template-columns: 460px 1fr; grid-template-rows: auto 1fr; column-gap: 2.5rem; }
+  .offer-big > img { grid-column: 1; grid-row: 1 / span 2; max-width: none; margin: 0; }
+  .offer-big > h1 { grid-column: 2; font-size: 2.4rem; }
+  .offer-big-text { grid-column: 2; }
+}
 .kit-form .formkit-form > div { padding: 20px !important; }
 .kit-form .formkit-header { margin: 0 0 10px !important; }
 .kit-form .formkit-header h2 { font-size: 1.6rem !important; line-height: 1.2 !important; margin: 0 !important; }
