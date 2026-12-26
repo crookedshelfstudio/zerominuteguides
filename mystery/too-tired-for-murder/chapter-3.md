@@ -6,6 +6,8 @@ chapter_title: "The Nephew"
 permalink: /mystery/too-tired-for-murder/chapter-3/
 image: /assets/img/mystery/ch3-the-nephew-2.jpg
 image_alt: "Watercolor of Viv on a leafy sidewalk with two small dogs: one barks at a well-dressed man on the phone in the bookshop doorway, and the other sniffs a lamppost"
+audio: /assets/audio/mystery/too-tired-for-murder-chapter-3.mp3
+audio_length: "about 9 minutes"
 description: "Chapter 3 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-2/
 next: /mystery/too-tired-for-murder/chapter-4/
@@ -94,11 +96,11 @@ It wasn't their usual time, but nobody complained. The small two trotted beside 
 
 Viv didn't decide to walk past The Turning Page. Her feet just took her there.
 
-The yellow tape was gone from the alley. A dark, expensive car was parked out front, and through the window Viv could see Graham inside the shop, moving between the shelves with his phone pressed to his ear.
+The yellow tape was gone from the alley. A dark, expensive car was parked out front, and the shop door was propped open again with the encyclopedias. Inside, Viv could see Graham moving between the shelves with his phone pressed to his ear.
 
 She slowed down. She told herself she was letting Biscuit sniff the lamppost. Biscuit, to his credit, sniffed it very thoroughly.
 
-The shop door was propped open again with the encyclopedias. Graham had his back to the street. His voice carried out, low and quick, not at all the soft, sad voice from the bakery.
+Graham had his back to the street now. His voice carried out, low and quick, not at all the soft, sad voice from the bakery.
 
 "...no, I know how it looks. Uncle Walter was the one holding everything up, and now he's..." He stopped and rubbed his forehead. "I'm not going to talk about that on the phone. People here are being very kind. They're bringing me casseroles, for heaven's sake."
 
