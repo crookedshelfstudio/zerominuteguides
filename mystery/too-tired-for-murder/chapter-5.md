@@ -9,6 +9,7 @@ image: /assets/img/mystery/viv-and-the-pack.jpg
 image_alt: "Watercolor of Viv, a silver-haired woman in a cardigan and apron, on her lakeside porch at sunset with four dogs and a tabby cat"
 description: "Chapter 5 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-4/
+next: /mystery/too-tired-for-murder/chapter-6/
 ---
 Danny Reyes came by at ten past seven, still in uniform, with the careful look of a young man who'd been told by his mother never to turn down a lady's invitation and was beginning to regret it.
 
