@@ -12,7 +12,9 @@ description: "Small cozy crosswords from The Too-Tired Mysteries, with a secret 
     <p class="lead">Puzzles, cast cards, and Viv's notes from <em>Too Tired for Murder</em>. Every crossword answer comes from the story, and the shaded squares hide a secret word that's a real clue. Sharp readers may solve the case before Viv does.</p>
   </div>
 
-  <article class="puzzle" data-src="{{ '/assets/puzzles/case-notes-01.json' | relative_url }}">
+  <p class="narrow-block"><strong>New:</strong> <a href="#case-notes-2">Case Notes #2, for Chapters 4 to 6</a>. Read those chapters first, because the clues give things away.</p>
+
+  <article class="puzzle" id="case-notes-1" data-src="{{ '/assets/puzzles/case-notes-01.json' | relative_url }}">
     <h2>Case Notes #1: Chapters 1 to 3</h2>
     <p class="small">Click a square and type. Click it again to switch between across and down. <a href="{{ '/assets/puzzles/case-notes-01.pdf' | relative_url }}">Print it instead</a>.</p>
     <div class="xw">
@@ -24,6 +26,24 @@ description: "Small cozy crosswords from The Too-Tired Mysteries, with a secret 
     </div>
     <div class="xw-secret">
       <p><strong>Viv's secret word:</strong> unscramble the letters in the shaded squares. Viv thinks it matters. She's not sure why yet.</p>
+      <p class="xw-shaded-letters" aria-live="polite"></p>
+    </div>
+    <p class="xw-actions"><button type="button" class="btn xw-check">Check my answers</button> <button type="button" class="btn btn-light xw-clear">Start over</button></p>
+    <p class="xw-msg" aria-live="polite"></p>
+  </article>
+
+  <article class="puzzle" id="case-notes-2" data-src="{{ '/assets/puzzles/case-notes-02.json' | relative_url }}">
+    <h2>Case Notes #2: Chapters 4 to 6</h2>
+    <p class="small">Click a square and type. Click it again to switch between across and down. <a href="{{ '/assets/puzzles/case-notes-02.pdf' | relative_url }}">Print it instead</a>.</p>
+    <div class="xw">
+      <div class="xw-grid" role="grid" aria-label="Crossword grid"></div>
+      <div class="xw-clues">
+        <div><h3>Across</h3><ol class="xw-across"></ol></div>
+        <div><h3>Down</h3><ol class="xw-down"></ol></div>
+      </div>
+    </div>
+    <div class="xw-secret">
+      <p><strong>Viv's secret word:</strong> unscramble the letters in the shaded squares. It's a clue Viv has already found, but she can't use it yet.</p>
       <p class="xw-shaded-letters" aria-live="polite"></p>
     </div>
     <p class="xw-actions"><button type="button" class="btn xw-check">Check my answers</button> <button type="button" class="btn btn-light xw-clear">Start over</button></p>
