@@ -6,6 +6,8 @@ chapter_title: "The Lady in Pearls"
 permalink: /mystery/too-tired-for-murder/chapter-6/
 image: /assets/img/mystery/ch6-lady-in-pearls.jpg
 image_alt: "Watercolor of a cozy bakery: an elegant woman in a spotless cream coat and pearls holds out a card to Viv, who stands behind the counter in a floury apron"
+audio: /assets/audio/mystery/too-tired-for-murder-chapter-6.mp3
+audio_length: "about 14 minutes"
 description: "Chapter 6 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-5/
 ---
@@ -73,7 +75,7 @@ She paid with a fifty, put the change in the jar for Walter's flowers, and read 
 
 She laid a business card on the counter. *Celeste Moreau, Silver Heron Properties.* There was a tiny silver bird in the corner, standing on one leg.
 
-Behind Viv, a pencil dropped on the crossword table.
+Across the room, a pencil dropped on the crossword table.
 
 A woman from the city. Last spring. Walter had sent her away with a copy of *Walden* and told her to read it twice.
 
@@ -213,7 +215,7 @@ Then she went to the closet in the hall and got down the box.
 
 It was only a shoebox. It had *PEMBERTON* on the lid. Inside were six years of quarterly totals, four sheets a year, and at the bottom of every one of them was Walter's signature. She'd never needed him to sign them. He'd just liked to. He said that if a person was going to add things up for you, the least you could do was put your name to it.
 
-Viv spread them out across the kitchen table in rows. Bruno rested his chin on the edge to supervise. Olive walked down the middle of last year, turned around once, and sat on the spring.
+Viv spread them out across the kitchen table in rows. Bruno rested his chin on the edge to supervise. Olive walked right across last year's paperwork, turned around once, and sat down on April, May and June.
 
 Twenty-four signatures, all in blue ink. She'd seen every one of them before. She'd just never seen them all at once.
 
