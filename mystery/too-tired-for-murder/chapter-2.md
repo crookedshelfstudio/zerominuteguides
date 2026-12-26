@@ -1,12 +1,11 @@
 ---
 layout: chapter
-portrait: true
 title: "Too Tired for Murder, Chapter 2: Folded Glasses"
 chapter: 2
 chapter_title: "Folded Glasses"
 permalink: /mystery/too-tired-for-murder/chapter-2/
-image: /assets/img/mystery/viv.jpg
-image_alt: "Watercolor of Viv, a silver-haired woman in a cardigan and flour-dusted apron, leaning on her porch by the lake at sunset with a knowing smile"
+image: /assets/img/mystery/ch2-folded-glasses.jpg
+image_alt: "Watercolor of round tortoiseshell reading glasses, folded and lying flat on a worn bookshop counter, beside a dish of cinnamon sticks and a muffin in a white paper bag"
 description: "Chapter 2 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-1/
 next: /mystery/too-tired-for-murder/chapter-3/
@@ -29,7 +28,7 @@ She looked past him into the shop. From the doorway, it looked the way it always
 
 Danny looked at her like she was a tired old lady who'd been reading too many mystery novels.
 
-"I'm serious," she said. She told him about the light. Bruno's shift. Eleven-forty. The yellow square in the back window that should have gone dark at nine.
+"I'm serious," she said. She told him about walking Bruno past the shop at eleven-forty. The yellow square in the back window that should have gone dark at nine.
 
 To his credit, Danny wrote it down in neat block letters.
 
@@ -55,7 +54,7 @@ Danny hesitated. "The front of the shop has been photographed and cleared. The b
 
 ---
 
-Inside, the shop smelled the way it always had, like paper and dust and cinnamon, and for one aching second Viv expected Walter to pop up from behind the counter and say, Ah, the muffin lady. Have you read the new one about the lighthouse keeper? You'll hate the ending. Take it anyway.
+Inside, the shop smelled the way it always had, like paper and dust and cinnamon, and for one aching second Viv expected Walter to pop up from behind the counter and say, "Ah, the muffin lady. Have you read the new one about the lighthouse keeper? You'll hate the ending. Take it anyway."
 
 She set the bag on the clear end of the counter, a little farther from the register than Walter liked it.
 
@@ -67,7 +66,7 @@ Viv stared at them.
 
 In twelve years, Viv couldn't remember seeing Walter put his glasses down like that.
 
-He pushed them up on top of his head when he wasn't using them, into that cloud of white hair, and then spent ten minutes every day looking for them while they sat right there on his head. It was a running joke between them. Have you seen my glasses, Viv? And she'd say, Walter, check the attic, and tap the top of her own head, and he'd laugh his wheezy laugh and find them.
+He pushed them up on top of his head when he wasn't using them, into that cloud of white hair, and then spent ten minutes every day looking for them while they sat right there on his head. It was a running joke between them. "Have you seen my glasses, Viv?" And she'd say, "Walter, check the attic," and tap the top of her own head, and he'd laugh his wheezy laugh and find them.
 
 Even when she sat with him to do the quarterly accounts, he left them perched in his hair. She'd once offered him a glasses case and he'd used it to store spare change.
 
@@ -77,7 +76,7 @@ Perhaps someone had picked them up from the floor and set them neatly on the cou
 
 "Danny," Viv said quietly.
 
-He was at her elbow in a second, looking nervous. "You said two minutes..."
+He was at her elbow in a second, looking nervous. "I said two minutes..."
 
 "Did you fold those?"
 
@@ -95,19 +94,19 @@ For the first time that morning, Danny Reyes looked uncertain.
 
 "Maybe," Viv said, because she could see he needed her to say it.
 
-A light that should have been off. Glasses that should have been on his head. Viv had spent years tracking down discrepancies other people insisted were too small to worry about. Small discrepancies had an irritating habit of leading to much bigger ones.
+A light that should have been off. Glasses that should have been on his head. Viv had been a bookkeeper for thirty years, and she'd spent most of them tracking down numbers that were off by a little, the kind other people insisted were too small to worry about. Small discrepancies had an irritating habit of leading to much bigger ones.
 
 ---
 
-It was past one when Viv finally got home. Her feet throbbed. Her eyes ached. And four dogs and one cat met her at the door as if she'd been gone for a year.
+It was past one when Viv finally finished her shift at the bakery and got home. Her feet throbbed. Her eyes ached. And four dogs met her at the door as if she'd been gone for a year.
 
 "I know, I know," she said, dropping her bag. Bruno brought her his tennis ball. Viv briefly considered whether his approach to problem-solving might be superior to hers.
 
 Olive was asleep on the laundry Viv had been meaning to fold since Tuesday. At least somebody had found a use for it.
 
-"Did Tyler take you out?" Viv asked.
+"Did Tyler take you all out?" Viv asked Bruno, who was the most reliable witness in the house.
 
-As if on cue, her phone buzzed. A text from Tyler Brooks, sixteen, the bakery's delivery boy and her midday dog walker, who was sweet, a little lazy, and the main suspect in every missing muffin case in town.
+As if on cue, her phone buzzed. A text from Tyler Brooks, eighteen, the bakery's delivery boy and her midday dog walker, who was sweet, a little lazy, and the main suspect in every missing muffin case in town.
 
 *walked them all!!! got a gum wrapper away from biscuit. also mrs finch says the bookshop guy didnt fall. she says she saw a MAN last nite*
 

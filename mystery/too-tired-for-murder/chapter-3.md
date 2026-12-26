@@ -1,12 +1,11 @@
 ---
 layout: chapter
-portrait: true
 title: "Too Tired for Murder, Chapter 3: The Nephew"
 chapter: 3
 chapter_title: "The Nephew"
 permalink: /mystery/too-tired-for-murder/chapter-3/
-image: /assets/img/mystery/rosa.jpg
-image_alt: "Watercolor of Rosa, a cheerful baker with dark curly hair, laughing behind a counter full of muffins"
+image: /assets/img/mystery/ch3-the-nephew.jpg
+image_alt: "Watercolor of Viv on a leafy sidewalk with two small dogs: one barks at a well-dressed man on the phone in the bookshop doorway, and the other sniffs a lamppost"
 description: "Chapter 3 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-2/
 next: /mystery/too-tired-for-murder/chapter-4/

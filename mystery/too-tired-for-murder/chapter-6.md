@@ -1,12 +1,11 @@
 ---
 layout: chapter
-portrait: true
 title: "Too Tired for Murder, Chapter 6: The Lady in Pearls"
 chapter: 6
 chapter_title: "The Lady in Pearls"
 permalink: /mystery/too-tired-for-murder/chapter-6/
-image: /assets/img/mystery/viv-and-the-pack.jpg
-image_alt: "Watercolor of Viv, a silver-haired woman in a cardigan and apron, on her lakeside porch at sunset with four dogs and a tabby cat"
+image: /assets/img/mystery/ch6-lady-in-pearls.jpg
+image_alt: "Watercolor of a cozy bakery: an elegant woman in a spotless cream coat and pearls holds out a card to Viv, who stands behind the counter in a floury apron"
 description: "Chapter 6 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-5/
 ---

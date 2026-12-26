@@ -1,12 +1,11 @@
 ---
 layout: chapter
-portrait: true
 title: "Too Tired for Murder, Chapter 5: Hank's Temper"
 chapter: 5
 chapter_title: "Hank's Temper"
 permalink: /mystery/too-tired-for-murder/chapter-5/
-image: /assets/img/mystery/viv-and-the-pack.jpg
-image_alt: "Watercolor of Viv, a silver-haired woman in a cardigan and apron, on her lakeside porch at sunset with four dogs and a tabby cat"
+image: /assets/img/mystery/ch5-hanks-temper.jpg
+image_alt: "Watercolor of a hardware store: a gruff man in a red ball cap scowls as he hands a dog biscuit to a happy Golden Retriever with her paws on the counter, while Viv tries not to smile"
 description: "Chapter 5 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-4/
 next: /mystery/too-tired-for-murder/chapter-6/

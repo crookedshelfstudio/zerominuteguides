@@ -1,12 +1,11 @@
 ---
 layout: chapter
-portrait: true
 title: "Too Tired for Murder, Chapter 4: Biscuit Eats a Clue"
 chapter: 4
 chapter_title: "Biscuit Eats a Clue"
 permalink: /mystery/too-tired-for-murder/chapter-4/
-image: /assets/img/mystery/meet-the-pack.jpg
-image_alt: "Watercolor of Viv laughing on her porch steps, hugging a Golden Retriever and a German Shepherd with a tennis ball, a small dog barking in her lap, a puppy chewing paper, and a tabby cat on the rail"
+image: /assets/img/mystery/ch4-biscuit-eats-a-clue.jpg
+image_alt: "Watercolor of a black-and-white puppy racing through a kitchen with a yellow sticky note in his mouth while Viv slides after him on a tennis ball, a Golden Retriever joins in, and a tabby cat looks on"
 description: "Chapter 4 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-3/
 next: /mystery/too-tired-for-murder/chapter-5/
