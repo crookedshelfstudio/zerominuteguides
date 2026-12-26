@@ -6,6 +6,8 @@ chapter_title: "Hank's Temper"
 permalink: /mystery/too-tired-for-murder/chapter-5/
 image: /assets/img/mystery/ch5-hanks-temper.jpg
 image_alt: "Watercolor of a hardware store: a gruff man in a red ball cap scowls as he hands a dog biscuit to a happy Golden Retriever with her paws on the counter, while Viv tries not to smile"
+audio: /assets/audio/mystery/too-tired-for-murder-chapter-5.mp3
+audio_length: "about 14 minutes"
 description: "Chapter 5 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-4/
 next: /mystery/too-tired-for-murder/chapter-6/
@@ -126,7 +128,7 @@ Daisy put both front paws on the counter and gave Hank the full force of her gol
 
 "Of course," Viv said.
 
-She set the folder on the counter and walked him through the numbers. Hank's fiscal year ended in October, because his father's had, and nobody had ever been able to talk him out of it. It had been an ordinary last quarter: good in September when everyone fixed their gutters, slow in October when everyone decided their gutters were fine after all. Hank grunted at the right places. He wore the same red ball cap he'd worn every day she'd known him, faded almost pink, with *DUNBAR HARDWARE* stitched across the front in letters that were starting to unravel.
+She set the folder on the counter and walked him through the numbers. Hank's fiscal year ended in October, because his father's had, and nobody had ever been able to talk him out of it. It had been an ordinary last quarter: good in September when everyone fixed their gutters, slow in October when everyone decided their gutters were fine after all. Hank grunted at the right places. He wore the same red ball cap he'd worn every day she'd known him, faded almost pink.
 
 Viv found herself looking at the cap more than she meant to.
 
@@ -186,7 +188,7 @@ Hank Dunbar had never read a book in his life, as far as she knew, unless you co
 
 She thought about what three hundred and forty dollars bought at a place like that. Not a paperback. Not a cookbook for somebody's sister. Something special, then. Something somebody had gone looking for.
 
-Keeping it out of the store books was fair enough. A man's personal shopping was his own business. It was just that in nine years of Hank's receipts, his personal shopping had been fishing line, birdseed and one very regrettable pair of plaid pants. It had never once been a book.
+Keeping it out of the store books was fair enough. A man's personal shopping was his own business. It was just that in nine years of Hank's receipts, the only personal things he'd ever bought were fishing line, birdseed and one very regrettable pair of plaid pants. He'd never once bought a book.
 
 She set the receipt aside, in a pile of its own. She didn't know what it meant. But she'd learned a long time ago that the numbers that don't fit are the ones worth keeping.
 
