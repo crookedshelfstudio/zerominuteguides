@@ -1,0 +1,85 @@
+{% comment %} Hidden labels that tell Google what each page is about. Visitors don't see them. The planner price here must match the price on the planner page. {% endcomment %}
+{% if page.url == "/" or page.url == "/index.html" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "{{ site.url }}/#organization",
+        "name": "Zero-Minute Guides",
+        "url": "{{ site.url }}/",
+        "logo": "{{ site.url }}/assets/img/apple-touch-icon-libby.png",
+        "description": {{ site.description | strip_html | strip_newlines | jsonify }},
+        "founder": { "@type": "Person", "@id": "{{ site.url }}/about/#libby-ashford", "name": "Libby Ashford", "url": "{{ site.url }}/about/" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "{{ site.url }}/#website",
+        "name": "Zero-Minute Guides",
+        "url": "{{ site.url }}/",
+        "publisher": { "@id": "{{ site.url }}/#organization" }
+      }
+    ]
+  }
+  </script>
+{% endif %}
+{% if page.permalink == "/books/" %}
+{% assign out_books = site.data.books | where: "coming_soon", false %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [{% for b in out_books %}
+      {
+        "@type": "Book",
+        "name": {{ b.title | jsonify }},
+        "alternativeHeadline": {{ b.subtitle | jsonify }},
+        "author": { "@type": "Person", "@id": "{{ site.url }}/about/#libby-ashford", "name": "Libby Ashford", "url": "{{ site.url }}/about/" },
+        "image": {{ site.url | append: b.cover | jsonify }},
+        "url": "{{ site.url }}/books/",
+        "inLanguage": "en",
+        "workExample": [
+          { "@type": "Book", "bookFormat": "https://schema.org/EBook", "url": {{ b.kindle_link | jsonify }} },
+          { "@type": "Book", "bookFormat": "https://schema.org/Paperback", "url": {{ b.paperback_link | jsonify }} }
+        ]
+      }{% unless forloop.last %},{% endunless %}{% endfor %}
+    ]
+  }
+  </script>
+{% endif %}
+{% if page.permalink == "/planner/" and site.planner_url and site.planner_url != "" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Where Is Everything? The Just-in-Case Planner",
+    "description": {{ page.description | jsonify }},
+    "image": "{{ site.url }}/assets/img/planner/cover.jpg",
+    "url": "{{ site.url }}/planner/",
+    "brand": { "@type": "Brand", "name": "Zero-Minute Guides" },
+    "offers": {
+      "@type": "Offer",
+      "price": "9.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "{{ site.url }}/planner/"
+    }
+  }
+  </script>
+{% endif %}
+{% if page.permalink == "/podcast/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    "name": "Too Tired for Self-Help: For Busy, Overwhelmed Women",
+    "description": {{ page.description | jsonify }},
+    "url": "{{ site.url }}/podcast/",
+    "image": "{{ site.url }}/assets/img/podcast/too-tired-for-self-help-cover.jpg",
+    "webFeed": "https://anchor.fm/s/11b6106f4/podcast/rss",
+    "sameAs": "https://open.spotify.com/show/0B2tF5oWLB0f3ExHIFUFRD",
+    "inLanguage": "en",
+    "author": { "@type": "Person", "@id": "{{ site.url }}/about/#libby-ashford", "name": "Libby Ashford", "url": "{{ site.url }}/about/" }
+  }
+  </script>
+{% endif %}
