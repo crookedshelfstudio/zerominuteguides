@@ -6,6 +6,8 @@ chapter_title: "Biscuit Eats a Clue"
 permalink: /mystery/too-tired-for-murder/chapter-4/
 image: /assets/img/mystery/ch4-biscuit-eats-a-clue.jpg
 image_alt: "Watercolor of a black-and-white puppy racing through a kitchen with a yellow sticky note in his mouth while Viv slides after him on a tennis ball, a Golden Retriever joins in, and a tabby cat looks on"
+audio: /assets/audio/mystery/too-tired-for-murder-chapter-4.mp3
+audio_length: "about 13 minutes"
 description: "Chapter 4 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 prev: /mystery/too-tired-for-murder/chapter-3/
 next: /mystery/too-tired-for-murder/chapter-5/
@@ -37,7 +39,7 @@ Someone had pinned the casserole schedule to the corkboard by the door. The chur
 
 "Bless him. He even ruled the lines." Rosa slid a tray of scones into the case. "Graham's on it, by the way. He signed up for nothing and he's getting a casserole every night until Christmas."
 
-Just before one, as Viv was untying her apron, her phone buzzed with a number she didn't know.
+Just before one, as Viv was getting ready to go home, her phone buzzed with a number she didn't know.
 
 "Viv? It's Graham. Graham Pemberton." His voice was warm again, the bakery voice, not the phone voice. "I'm so sorry to bother you. I wondered if you might stop by the shop this afternoon. The attorney's asking for the shop's figures, and I can't make heads or tails of Walter's system. You said you had the quarterly totals?"
 
@@ -65,6 +67,8 @@ So at a quarter to four, Viv set out down Lakeview Road with her folder of quart
 
 "Best behavior," she told them at the bookshop door. "We are professionals."
 
+Under her coat, she was still wearing her bakery apron.
+
 Pearl looked at the door and growled, very softly, from somewhere deep in her tiny chest.
 
 "Pearl."
@@ -81,7 +85,7 @@ Pearl barked once. It was not a friendly bark. It was the bark of a small, loud 
 
 "She barked at me yesterday too," Graham said. "I'm starting to take it personally." He stepped back to let them in. "Come in, please. I made the coffee. I can't promise it's coffee."
 
-It was coffee, more or less. They sat at the front counter, where Walter used to sit, and Viv opened her folder and walked him through the numbers. The Turning Page had never made much money, and Walter had never much minded. He'd cared about paying the light bill, the heat bill, and the occasional bill at Rosa's for blueberry muffins, and in a good year the shop did.
+It was coffee, more or less. They sat at the front counter, where Walter used to sit, and Viv opened her folder and walked him through the numbers. The Turning Page had never made much money, and Walter had never much minded. He'd cared about paying the light bill, the heat bill, and the occasional bill at Rosa's for blueberry muffins. In a good year, the shop made just enough to cover all three.
 
 Graham listened carefully. He asked good questions. He asked how much the building might be worth, which was a fair question for someone settling an estate. Then he asked whether the lot next door counted as part of the property, which was also a fair question. Viv just wished it hadn't been the second thing he'd asked.
 
@@ -159,11 +163,11 @@ Pearl, in Viv's arms, growled.
 
 She didn't remember most of the walk home. She remembered her hand in her pocket, holding the folded note the whole way, as if it might jump out and run back down the street.
 
-She knew exactly what she was going to do. She'd charge her phone and call Danny Reyes. She'd put the note in a plastic bag, the way they did on television, even though it had already been in a puppy's nose and her own pocket. And she would not hang up until Danny had written down something longer than two words.
+She knew exactly what she was going to do. She'd charge her phone and call Danny Reyes. She'd put the note in a plastic bag, the way they did on television, even though it had already been on a puppy's nose and in her own pocket. And she would not hang up until Danny had written down something longer than two words.
 
 The minute she got inside, she unfolded the note and set it on the kitchen table, plugged her phone into the charger by the toaster, and pulled open the drawer where she kept the sandwich bags.
 
-The drawer stuck. It always stuck.
+The drawer was stuck. It was always stuck.
 
 By the time she'd wrestled it open, Olive had jumped onto the table to see what all the fuss was about, and the little yellow note was drifting off the edge to the floor.
 
@@ -173,7 +177,7 @@ Biscuit had been waiting under that table his whole life for exactly this moment
 
 "*No,*" Viv said. "Biscuit, no, drop it, *drop it*..."
 
-Biscuit ran. Viv ran after her. Daisy, sure it was a game, ran after Viv. Bruno left his ball in the doorway to see what the excitement was, and Viv stepped on it and slid halfway across the kitchen on one foot, arms out like a figure skater who had never had a lesson.
+Biscuit ran. Viv ran after him. Daisy, sure it was a game, ran after Viv. Bruno left his ball in the doorway to see what the excitement was, and Viv stepped on it and slid halfway across the kitchen on one foot, arms out like a figure skater who had never had a lesson.
 
 She finally cornered Biscuit behind the recycling bin. The puppy was sitting very still with his mouth closed and the expression of someone who knew nothing about anything.
 
