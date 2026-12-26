@@ -15,9 +15,9 @@ Danny Reyes came by at ten past seven, still in uniform, with the careful look o
 
 Viv had the scrap of sticky note waiting for him in a sandwich bag in the middle of the kitchen table, like the centerpiece at a very sad dinner party.
 
-"Biscuit ate the top half," she said, before he could ask. "She's fine. I checked. She's had a very big day and she's sleeping it off."
+"Biscuit ate the top half," she said, before he could ask. "He's fine. I checked. He's had a very big day and he's sleeping it off."
 
-Danny looked at Biscuit, who was asleep upside down in the laundry basket with her back legs in the air. Then he looked at the bag.
+Danny looked at Biscuit, who was asleep upside down in the laundry basket with his back legs in the air. Then he looked at the bag.
 
 "Do NOT sign," he read.
 

@@ -95,7 +95,7 @@ Viv didn't decide to walk past The Turning Page. Her feet just took her there.
 
 The yellow tape was gone from the alley. A dark, expensive car was parked out front, and through the window Viv could see Graham inside the shop, moving between the shelves with his phone pressed to his ear.
 
-She slowed down. She told herself she was letting Biscuit sniff the lamppost. Biscuit, to her credit, sniffed it very thoroughly.
+She slowed down. She told herself she was letting Biscuit sniff the lamppost. Biscuit, to his credit, sniffed it very thoroughly.
 
 The shop door was propped open again with the encyclopedias. Graham had his back to the street. His voice carried out, low and quick, not at all the soft, sad voice from the bakery.
 

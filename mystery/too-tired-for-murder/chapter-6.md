@@ -204,9 +204,9 @@ She'd left the cream-colored paper on the kitchen chair while she took off her c
 
 Biscuit had eaten the salary.
 
-She'd gone about it neatly, for Biscuit. The silver heron was still there. So was *Dear Mrs. Holloway.* But where the number had been, there was now a damp, half-moon-shaped hole. Next to it sat a puppy with a shred of very expensive paper stuck to her chin.
+He'd gone about it neatly, for Biscuit. The silver heron was still there. So was *Dear Mrs. Holloway.* But where the number had been, there was now a damp, half-moon-shaped hole. Next to it sat a puppy with a shred of very expensive paper stuck to his chin.
 
-"Well," Viv told her. "I guess that settles that."
+"Well," Viv told him. "I guess that settles that."
 
 She called Danny, got his voicemail, and told it everything. Graham and Celeste, settled. Papers for the shop and the lot, already signed. The originals somewhere in town, with somebody Celeste wouldn't name. And a signature Celeste didn't seem to have seen for herself. She was just getting to the job offer when it beeped and cut her off.
 

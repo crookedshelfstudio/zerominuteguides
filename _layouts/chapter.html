@@ -6,6 +6,12 @@ layout: default
   <p class="kicker">Too Tired for Murder &middot; Chapter {{ page.chapter }}</p>
   <h1>{{ page.chapter_title }}</h1>
   {% if page.image %}<img class="feature{% if page.portrait %} portrait{% endif %}" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">{% endif %}
+  {% if page.audio %}
+  <div class="listen-box">
+    <p><strong>Too tired to read? Listen instead.</strong> Chapter {{ page.chapter }}, read by Libby{% if page.audio_length %} ({{ page.audio_length }}){% endif %}.</p>
+    <audio controls preload="none" src="{{ page.audio | relative_url }}">Your browser can't play audio. <a href="{{ page.audio | relative_url }}">Download the chapter</a> instead.</audio>
+  </div>
+  {% endif %}
   <div class="prose">
     {{ content }}
   </div>

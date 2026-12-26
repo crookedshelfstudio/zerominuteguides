@@ -122,15 +122,15 @@ Then she felt a small, determined tug on her wrist.
 
 Biscuit had discovered the space under the counter.
 
-It was low and dark and full of the dust of several decades. Biscuit had wedged her whole front half into it and was digging at something with the enthusiasm of a dog who'd been promised treasure.
+It was low and dark and full of the dust of several decades. Biscuit had wedged his whole front half into it and was digging at something with the enthusiasm of a dog who'd been promised treasure.
 
 "Biscuit," Viv whispered. "Out."
 
-Biscuit backed out, sneezed, and trotted proudly over to Viv with a piece of yellow paper stuck to her nose.
+Biscuit backed out, sneezed, and trotted proudly over to Viv with a piece of yellow paper stuck to his nose.
 
 It was a sticky note.
 
-Viv peeled it off her. It was crumpled and dusty, as if it had slipped off the edge of the counter and slid down the gap behind it. She couldn't tell whether it had been there for a day or a month. On it, in Walter's spidery handwriting, in the blue ink he used for everything from receipts to birthday cards, were two lines.
+Viv peeled it off him. It was crumpled and dusty, as if it had slipped off the edge of the counter and slid down the gap behind it. She couldn't tell whether it had been there for a day or a month. On it, in Walter's spidery handwriting, in the blue ink he used for everything from receipts to birthday cards, were two lines.
 
 *G. 11:30*
 
@@ -170,15 +170,15 @@ By the time she'd wrestled it open, Olive had jumped onto the table to see what 
 
 It never landed.
 
-Biscuit had been waiting under that table her whole life for exactly this moment.
+Biscuit had been waiting under that table his whole life for exactly this moment.
 
 "*No,*" Viv said. "Biscuit, no, drop it, *drop it*..."
 
 Biscuit ran. Viv ran after her. Daisy, sure it was a game, ran after Viv. Bruno left his ball in the doorway to see what the excitement was, and Viv stepped on it and slid halfway across the kitchen on one foot, arms out like a figure skater who had never had a lesson.
 
-She finally cornered Biscuit behind the recycling bin. The puppy was sitting very still with her mouth closed and the expression of someone who knew nothing about anything.
+She finally cornered Biscuit behind the recycling bin. The puppy was sitting very still with his mouth closed and the expression of someone who knew nothing about anything.
 
-"Open," Viv said, and gently pried her jaws apart.
+"Open," Viv said, and gently pried his jaws apart.
 
 Out came half a sticky note, damp and chewed along one edge.
 
@@ -186,7 +186,7 @@ Only half.
 
 Biscuit swallowed thoughtfully.
 
-Viv sat down on the kitchen floor. She'd been sitting on a lot of floors lately. She checked the puppy over, and Biscuit seemed perfectly happy, wagging and not at all sorry. Viv decided to keep a close eye on her for the rest of the night anyway. Then she smoothed the soggy little scrap flat on her knee and held it up to the light.
+Viv sat down on the kitchen floor. She'd been sitting on a lot of floors lately. She checked the puppy over, and Biscuit seemed perfectly happy, wagging and not at all sorry. Viv decided to keep a close eye on him for the rest of the night anyway. Then she smoothed the soggy little scrap flat on her knee and held it up to the light.
 
 The top half was gone. *G. 11:30* was inside a puppy now, and nowhere else in the world.
 

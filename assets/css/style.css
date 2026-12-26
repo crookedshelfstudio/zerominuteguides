@@ -345,3 +345,8 @@ p { margin: 0 0 1em; }
 .planner-pages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.5rem; }
 .planner-pages img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 6px 18px rgba(60, 40, 20, .2); }
 @media (min-width: 860px) { .planner-pages { grid-template-columns: repeat(4, 1fr); } }
+
+/* Mystery chapters: audio player */
+.listen-box { background: var(--teal-soft); border-radius: var(--radius); padding: 1rem 1.25rem 1.1rem; margin: 1.25rem 0 1.75rem; }
+.listen-box p { margin: 0 0 .7rem; }
+.listen-box audio { display: block; width: 100%; }

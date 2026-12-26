@@ -8,6 +8,8 @@ image: /assets/img/mystery/turning-page-night.jpg
 image_alt: "Watercolor of a small lakeside bookshop at night, closed and dark, with one side window glowing yellow under a full moon"
 description: "Chapter 1 of Too Tired for Murder, a free cozy mystery by Libby Ashford."
 next: /mystery/too-tired-for-murder/chapter-2/
+audio: /assets/audio/mystery/too-tired-for-murder-chapter-1.mp3
+audio_length: "about 10 minutes"
 ---
 By eleven o'clock at night, Viv Holloway had been awake for nineteen hours. She'd accomplished approximately half of what she'd intended to do, and four dogs were waiting to discuss the other half.
 
@@ -23,7 +25,7 @@ Pearl, who was eleven, the size of a loaf of bread, and the owner of the loudest
 
 Behind her, on the couch, Olive the cat opened one green eye and closed it again, the way you'd close a book you weren't interested in. Olive had come to live with Viv three weeks ago from a house with too many cats and not enough kindness, and she had decided almost at once that the dogs were beneath her and the couch was hers. Viv couldn't argue with either.
 
-The two smaller dogs went out together. Pearl inspected the same three blades of grass she inspected every night. Biscuit tried to eat a leaf, then a stick, then a corner of the paper from Mrs. Finch's newspaper box, until Viv scooped her up and carried her home under one arm.
+The two smaller dogs went out together. Pearl inspected the same three blades of grass she inspected every night. Biscuit tried to eat a leaf, then a stick, then a corner of the paper from Mrs. Finch's newspaper box, until Viv tucked the puppy under one arm and headed home.
 
 Shift two was Daisy, the Golden Retriever, who twirled on the porch for no reason at all except that she was happy to be alive, and who greeted the mailbox, the hedge, and the moon as if they were old friends.
 
@@ -39,11 +41,11 @@ Bruno, who agreed with everything as long as the ball was involved, trotted ahea
 
 The corner of Lakeview and Main was the heart of Larkspur Lake, if a town that small could be said to have a heart. On one side was the Rise & Shine Bakery, dark now, with Rosa's hand-lettered sign promising PUMPKIN MUFFINS TOMORROW. Across from it was the diner, closed since nine. And down at the end of the block, right where Main Street met the lake, was The Turning Page.
 
-Viv had loved that bookshop since the day she'd moved to town. It was crooked and narrow and smelled like old paper and cinnamon, because Walter Pemberton kept a little dish of cinnamon sticks by the register "for atmosphere." Walter was seventy-eight, thin as a bookmark, and kind in a way that had nothing to do with being polite. Viv was his bookkeeper and did his books every quarter, and every quarter he paid her in money and in mystery books, insisting she take home "just one" paperback, which was never just one.
+Viv had loved that bookshop since the day she'd moved to town. It was crooked and narrow and smelled like old paper and cinnamon, because Walter Pemberton, who owned the place, kept a little dish of cinnamon sticks by the register "for atmosphere." Walter was seventy-eight, thin as a bookmark, and kind in a way that had nothing to do with being polite. Viv was his bookkeeper and did his books every quarter, and every quarter he paid her in money and in mystery books, insisting she take home "just one" paperback, which was never just one.
 
 Walter was also, more than any man Viv had ever met, a creature of habit.
 
-He opened the shop at ten. He ate one of Rosa's blueberry muffins at ten-fifteen. He closed at six, read in the back room until nine, and then turned off the back light, locked the door, and walked up the hill to his little white house. Even on Christmas, when the shop was closed, he'd stop in to read.
+He opened the shop at ten. He ate one of Rosa's blueberry muffins at ten-fifteen. He closed at six, read in the back room until nine, and then turned off the back light, locked the door, and walked up the hill to his little white house. Even on Christmas, with the shop closed and nobody coming in, he'd unlock the back door, turn on the light and read.
 
 Viv knew this because she'd walked past the shop at nine o'clock a hundred times and watched that light go out like clockwork.
 
@@ -91,21 +93,21 @@ The bakery smelled like cinnamon and burnt sugar by six o'clock the next morning
 
 Viv laughed, and for a little while the morning was ordinary and good. She boxed muffins, wiped counters, and listened to the bell over the door ring and ring as Larkspur Lake woke up and came in for coffee. Mrs. Finch came in for her usual: one cinnamon roll, one decaf, and one complete report on everyone else's business. Hank from the hardware store came in, grunted, and left with a coffee so black it could have been motor oil. The two retired teachers who did the crossword together came in and argued, lovingly, about a seven-letter word for "difficult."
 
-Just before ten, Viv put a blueberry muffin in a white paper bag and set it by the register. She always dropped it off on her ten o'clock break.
+Just before ten, somebody knocked at the back door, and Rosa went to answer it. Viv put a blueberry muffin in a white paper bag and set it by the register. She always dropped it off on her ten o'clock break.
 
-"For Walter," she said to Rosa. "I'll run it down on my break."
+"For Walter," she said, when Rosa came back. "I'll run it down on my break."
 
-Rosa stopped smiling.
+Rosa didn't answer. She was still holding the spatula, as if she'd forgotten it was there.
 
 Viv had known Rosa for twelve years. She recognized that expression from funerals.
 
-"Viv," Rosa said quietly. "Honey. You haven't heard?"
+"Viv," Rosa said quietly. "Honey."
 
 The bell over the door rang. Nobody looked up.
 
-"Heard what?" Viv asked, though something cold had already settled in her stomach, the same cold she'd felt standing on the sidewalk the night before.
+"What is it?" Viv asked, though something cold had already settled in her stomach, the same cold she'd felt standing on the sidewalk the night before.
 
-Rosa set down the spatula. "Danny Reyes came in at seven. Officer Reyes. They found Walter this morning, at the bottom of the back stairs in the shop." She swallowed. "He's gone, Viv. They think he fell. Sometime last night. I thought somebody had already told you."
+Rosa set down the spatula. "That was Danny Reyes. Officer Reyes. They found Walter this morning, at the bottom of the back stairs in the shop." She swallowed. "He's gone, Viv. They think he fell. Sometime last night."
 
 The paper bag with the blueberry muffin sat on the counter between them, looking very small.
 
