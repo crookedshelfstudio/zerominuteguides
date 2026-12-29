@@ -9,10 +9,10 @@ description: "The Zero-Minute Guides by Libby Ashford: one short book a month fo
   <h1>The Zero-Minute Guides</h1>
   <p class="lead">One short book a month for people with zero time and less energy. Each guide is quick to read, a little funny, and built around small steps you can actually do.</p>
   <div class="books-early">
-    {% include early-copy-feature.html %}
+    {% include method-feature.html %}
   </div>
   <div class="book-list">
-    {% for book in books %}{% unless book.coming_soon %}
+    {% for book in books %}{% unless book.coming_soon or book.title == "The Zero-Minute Method" %}
       {% include book-card.html %}
     {% endunless %}{% endfor %}
     {% assign soon_books = site.data.books | sort: "number" %}

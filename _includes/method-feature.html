@@ -1,0 +1,15 @@
+{% comment %} The Zero-Minute Method feature: homepage, Books page and the free to-do list page. Details come from _data/books.yml. {% endcomment %}
+{% for book in site.data.books %}{% if book.title == "The Zero-Minute Method" %}
+<div class="early-feature method-feature">
+  <img src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title }} by Libby Ashford" width="640" height="960">
+  <div>
+    <p class="kicker">The book behind the free to-do list</p>
+    <h2>{{ book.title }}</h2>
+    <p class="subtitle">{{ book.subtitle }}</p>
+    <p>Everybody else is adding things to their list this January. This book helps you take some off.</p>
+    <p>It sorts your day into <strong>Must Do</strong>, <strong>Might Do</strong> and <strong>Nobody Will Die If I Don't</strong>. It takes about three minutes a day, with no new planner and no 5&nbsp;a.m. alarm. Twelve short, funny chapters, and not one green smoothie.</p>
+    {% include buy-buttons.html %}
+    <p class="note">On Amazon in Kindle and paperback.</p>
+  </div>
+</div>
+{% endif %}{% endfor %}

@@ -7,22 +7,28 @@ layout: default
     <img class="hero-avatar" src="{{ '/assets/img/libby-portrait.jpg' | relative_url }}" alt="Libby, smiling, chin on her hand, in a cozy cardigan" width="640" height="640">
     <h1>Self-help for people too tired for self-help.</h1>
     <div class="hero-offer">
-      <img src="{{ '/assets/img/books/book04-cover.jpg' | relative_url }}" alt="Cover of Too Worried to Enjoy This by Libby Ashford" width="600" height="900">
+      <img src="{{ '/assets/img/realistic-to-do-list-preview-v2.jpg' | relative_url }}" alt="The Realistic To-Do List, with sections for Must Do, Might Do and Nobody Will Die If I Don't" width="900" height="1164">
       <div>
-        <p class="hero-offer-kicker">Free for the first 50 readers</p>
-        <p class="hero-offer-title">Up at 3 a.m. worrying again? Read my new book free, before it's on Amazon.</p>
+        <p class="hero-offer-kicker">Free printable to-do list</p>
+        <p class="hero-offer-title">Must Do. Might Do. Nobody Will Die If I Don't.</p>
       </div>
     </div>
     <div class="kit-form-compact hero-form">
-      {% include kit-form-earlyreader.html %}
-      <p class="form-note">Your copy of <em>Too Worried to Enjoy This</em> comes by email right away, plus one email when each new guide comes out.</p>
+      {% include kit-form.html %}
+      <p class="form-note">It comes by email in a minute, plus one email when each new book comes out.</p>
     </div>
     <p class="lead">Short, funny, doable books for people running on empty. No 5&nbsp;a.m. routines. No green smoothies. Just one small step at a time.</p>
     <p class="buttons">
       <a class="btn btn-light" href="{{ '/books/' | relative_url }}">See the Books</a>
-      <a class="btn btn-outline-light" href="{{ '/free-checklist/' | relative_url }}">Get My Free Realistic To-Do List</a>
+      <a class="btn btn-outline-light" href="{{ '/mystery/' | relative_url }}">Read a Free Cozy Mystery</a>
     </p>
     <p class="hero-watch"><a href="#meet-libby">&#9654; Meet Libby (40 seconds)</a></p>
+  </div>
+</section>
+
+<section class="section" id="the-method">
+  <div class="wrap">
+    {% include method-feature.html %}
   </div>
 </section>
 
@@ -44,7 +50,6 @@ layout: default
 <section class="section home-today">
   <div class="wrap">
     {% include today-card.html %}
-    {% include todo-card.html %}
     {% include vine-divider.html %}
   </div>
 </section>
@@ -57,7 +62,7 @@ layout: default
         <p class="kicker">New: a free cozy mystery</p>
         <h2>Too Tired for Murder</h2>
         <p>Viv Holloway bakes at dawn, does half the town's books at night, and walks her dog past the bookshop at 11:40. By morning, gentle old Walter is gone, and everyone says he slipped. Viv isn't so sure.</p>
-        <p>The first four chapters are free to read right now, with more on the way and puzzles that hide real clues.</p>
+        <p>The first six chapters are free to read right now, with more on the way and puzzles that hide real clues.</p>
         <p class="buttons"><a class="btn" href="{{ '/mystery/too-tired-for-murder/chapter-1/' | relative_url }}">Read Chapter 1 free</a> <a class="btn btn-outline" href="{{ '/mystery/' | relative_url }}">About the series</a></p>
       </div>
     </div>
