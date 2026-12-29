@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Too Tired to Clean After Work? Start With This"
-date: 2026-12-29 10:30:00 -0500
+date: 2026-12-29 09:00:00 -0500
 preview: "Home from work, out of energy, and the house didn't clean itself again? Here's what really has to happen tonight, what can wait, and what you can do sitting down."
 image: /assets/img/blog/too-tired-to-clean.jpg
 image_alt: "Watercolor of a cozy living room at night: a basket of clean towels sitting on a cream couch, one striped sock beside it, work shoes and a bag on the floor, and a sleepy-faced speckled mug under an amber lamp"

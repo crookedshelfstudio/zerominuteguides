@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Cozy Mysteries With Dogs: Read This One Free Online"
-date: 2026-12-29 10:40:00 -0500
+date: 2026-12-29 09:10:00 -0500
 preview: "Love a cozy mystery with a dog in it? Here's one with four, plus a cat who's above all this. Read it or listen to it free, and yes, the dogs are fine."
 image: /assets/img/blog/cozy-mysteries-with-dogs.jpg
 image_alt: "Watercolor of a cozy reading corner at night: a Golden Retriever asleep in a cream armchair, a small white dog on its arm, a German Shepherd with a tennis ball, a black puppy holding a torn piece of paper, and an unimpressed tabby cat in a window over a moonlit lake"
