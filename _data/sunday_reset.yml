@@ -1,5 +1,5 @@
-# The newest Sunday Reset episode, shown at the top of the Videos page.
-# Each Sunday: change youtube_id, title and blurb to the new episode (the ID is the part after "watch?v=").
+# The Sunday Reset ended Dec 29, 2026. This episode stays at the top of the Videos page.
+# To feature a different video: change youtube_id, title and blurb (the ID is the part after "watch?v=").
 youtube_id: "nHZJkGvYEh8"
 title: "Can't Stop Worrying? How to Park Your Worries in 5 Minutes"
 blurb: "Five minutes and one sheet of paper. Draw a line down the middle, worries on the left, and ask one question about each: can I do something about this, this week? If not, it gets parked."
