@@ -1,20 +1,28 @@
 ---
 layout: default
-title: How-To Videos
+title: Videos
 permalink: /videos/
-description: "Zero-Minute How-To videos: one small, doable step in under a minute. Better sleep, less worry, and a little more time."
+description: "Videos from Libby Ashford: listen to Too Tired for Murder, a free cozy mystery audiobook, and watch short how-tos for tired people."
 ---
 <section class="wrap page videos-page">
   <div class="narrow-block">
-    <p class="kicker">Zero-Minute How-To</p>
-    <h1>How-To Videos</h1>
-    <p class="lead">One small step, in under a minute. Watch one with your coffee, try it tonight.</p>
+    <p class="kicker">Watch and listen</p>
+    <h1>Videos</h1>
+    <p class="lead">A cozy mystery to listen to, and small steps you can try tonight.</p>
   </div>
+
+  <article class="reset-feature">
+    <p class="video-topic">A cozy mystery audiobook</p>
+    <h2>Too Tired for Murder, Chapter 1</h2>
+    <div class="reset-frame"><iframe src="https://www.youtube-nocookie.com/embed/K_OhWNaUwrE" title="Too Tired for Murder, Chapter 1: The Light at 11:40" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <p>Viv Holloway has two jobs, four dogs, and no energy left for a murder. She's getting one anyway. Put your feet up and listen.</p>
+    <p class="small-link">Can't wait for the next one? <a href="{{ '/mystery/' | relative_url }}">Read or listen to more chapters free</a>.</p>
+  </article>
 
   {% assign sr = site.data.sunday_reset %}
   {% if sr.youtube_id and sr.youtube_id != "" %}
   <article class="reset-feature">
-    <p class="video-topic">From The Sunday Reset</p>
+    <p class="video-topic">A small step for worry</p>
     <h2>{{ sr.title }}</h2>
     <div class="reset-frame"><iframe src="https://www.youtube-nocookie.com/embed/{{ sr.youtube_id }}" title="{{ sr.title | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
     <p>{{ sr.blurb }}</p>
@@ -42,6 +50,6 @@ description: "Zero-Minute How-To videos: one small, doable step in under a minut
   </div>
 
   <div class="narrow-block">
-    <p>New how-tos every week. Want every small step on one page? <a href="{{ '/free-checklist/' | relative_url }}">Get the free checklist</a>, or <a href="https://www.youtube.com/@Zero-MinuteGuides" rel="noopener">subscribe on YouTube</a>.</p>
+    <p>New funny Shorts every Saturday. Want every small step on one page? <a href="{{ '/free-checklist/' | relative_url }}">Get the free checklist</a>, or <a href="https://www.youtube.com/@Zero-MinuteGuides" rel="noopener">subscribe on YouTube</a>.</p>
   </div>
 </section>

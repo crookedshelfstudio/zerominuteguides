@@ -241,6 +241,8 @@ p { margin: 0 0 1em; }
 .reset-feature h2 { font-size: 1.4rem; margin: .3rem 0 .8rem; }
 .reset-frame { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: var(--teal-dark); }
 .reset-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+.reset-frame + p { margin-top: .9rem; }
+.listen-box audio + p { margin: .8rem 0 0; }
 .video-topic { text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; font-weight: 700; color: var(--wood); margin: .9rem 0 0; }
 .small-link { font-size: .95rem; }
 .small-note { font-size: .9rem; color: #6b6b6b; }

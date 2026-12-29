@@ -29,7 +29,7 @@ Worries are much louder in your head than on paper. Grab a sheet of paper and fi
 
 Then fold the paper up and put it in a drawer. Your worries now have somewhere to sit, so they don't have to ride around with you all week.
 
-In an episode of *The Sunday Reset* on YouTube, I walk through it one step at a time, so you can do it together with me.
+In my video on YouTube, I walk through it one step at a time, so you can do it together with me.
 
 ## 2. Check your track record
 

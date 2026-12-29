@@ -10,6 +10,7 @@ description: "Chapter 1 of Too Tired for Murder, a free cozy mystery by Libby As
 next: /mystery/too-tired-for-murder/chapter-2/
 audio: /assets/audio/mystery/too-tired-for-murder-chapter-1.mp3
 audio_length: "about 10 minutes"
+youtube_id: K_OhWNaUwrE
 ---
 By eleven o'clock at night, Viv Holloway had been awake for nineteen hours. She'd accomplished approximately half of what she'd intended to do, and four dogs were waiting to discuss the other half.
 

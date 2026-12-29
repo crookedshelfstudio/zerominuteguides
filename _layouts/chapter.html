@@ -10,6 +10,7 @@ layout: default
   <div class="listen-box">
     <p><strong>Too tired to read? Listen instead.</strong> Chapter {{ page.chapter }}, read by Libby{% if page.audio_length %} ({{ page.audio_length }}){% endif %}.</p>
     <audio controls preload="none" src="{{ page.audio | relative_url }}">Your browser can't play audio. <a href="{{ page.audio | relative_url }}">Download the chapter</a> instead.</audio>
+    {% if page.youtube_id %}<p class="small-link">Or <a href="https://www.youtube.com/watch?v={{ page.youtube_id }}" rel="noopener">watch this chapter on YouTube</a>, with paintings and the words on the screen.</p>{% endif %}
   </div>
   {% endif %}
   <div class="prose">
